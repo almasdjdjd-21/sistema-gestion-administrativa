@@ -1,0 +1,37 @@
+[
+ {
+  "id": "PR01",
+  "razon_social": "Agrícola Valle del Chira S.A.C.",
+  "rubro": "Mango fresco",
+  "ciudad": "Sullana",
+  "nota": "Proveedor ficticio"
+ },
+ {
+  "id": "PR02",
+  "razon_social": "Fundo Las Lomas E.I.R.L.",
+  "rubro": "Mango fresco",
+  "ciudad": "Tambogrande",
+  "nota": "Proveedor ficticio"
+ },
+ {
+  "id": "PR03",
+  "razon_social": "Distribuidora Azucarera Norte S.A.C.",
+  "rubro": "Azúcar e insumos",
+  "ciudad": "Chiclayo",
+  "nota": "Proveedor ficticio"
+ },
+ {
+  "id": "PR04",
+  "razon_social": "Envases del Pacífico S.A.C.",
+  "rubro": "Envases y empaques",
+  "ciudad": "Lima",
+  "nota": "Proveedor ficticio"
+ },
+ {
+  "id": "PR05",
+  "razon_social": "Cartones Piura E.I.R.L.",
+  "rubro": "Cajas de cartón",
+  "ciudad": "Piura",
+  "nota": "Proveedor ficticio"
+ }
+]

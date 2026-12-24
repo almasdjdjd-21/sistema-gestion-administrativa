@@ -1,0 +1,73 @@
+{
+ "2026-01": {
+  "ingresos": 75108.5,
+  "gastos": 69300.51,
+  "resultado": 5807.99,
+  "presupuesto_gastos": 68200,
+  "ejecucion_presupuesto": 101.6,
+  "tareas_periodo": 11,
+  "tareas_a_tiempo": 9,
+  "cumplimiento_actividades": 81.8,
+  "ordenes_terminadas": 12,
+  "eficiencia_operativa": 98.3,
+  "ordenes_a_tiempo": 66.7,
+  "productividad": 17.73,
+  "rotacion_pt": 5.63,
+  "productos_bajo_minimo": 0
+ },
+ "2026-02": {
+  "ingresos": 72655.5,
+  "gastos": 70641.62,
+  "resultado": 2013.88,
+  "presupuesto_gastos": 68200,
+  "ejecucion_presupuesto": 103.6,
+  "tareas_periodo": 11,
+  "tareas_a_tiempo": 6,
+  "cumplimiento_actividades": 54.5,
+  "ordenes_terminadas": 12,
+  "eficiencia_operativa": 94.4,
+  "ordenes_a_tiempo": 75.0,
+  "productividad": 17.58,
+  "rotacion_pt": 4.96,
+  "productos_bajo_minimo": 0
+ },
+ "2026-03": {
+  "ingresos": 73795.0,
+  "gastos": 71840.35,
+  "resultado": 1954.65,
+  "presupuesto_gastos": 68200,
+  "ejecucion_presupuesto": 105.3,
+  "tareas_periodo": 11,
+  "tareas_a_tiempo": 7,
+  "cumplimiento_actividades": 63.6,
+  "ordenes_terminadas": 11,
+  "eficiencia_operativa": 92.6,
+  "ordenes_a_tiempo": 72.7,
+  "productividad": 17.45,
+  "rotacion_pt": 5.75,
+  "productos_bajo_minimo": 1
+ },
+ "T1": {
+  "ingresos": 221559.0,
+  "gastos": 211782.48,
+  "resultado": 9776.52,
+  "presupuesto_gastos": 204600,
+  "ejecucion_presupuesto": 103.5,
+  "tareas_periodo": 33,
+  "tareas_a_tiempo": 22,
+  "cumplimiento_actividades": 66.7,
+  "ordenes_terminadas": 35,
+  "eficiencia_operativa": 95.1,
+  "ordenes_a_tiempo": 71.4,
+  "productividad": 17.59,
+  "rotacion_pt": 19.25,
+  "productos_bajo_minimo": 1
+ },
+ "al_corte": {
+  "tareas_vencidas": 2,
+  "oc_pendientes": 2,
+  "oc_retrasadas": 1,
+  "solicitudes_pendientes": 2,
+  "ordenes_retrasadas": 1
+ }
+}

@@ -1,0 +1,83 @@
+[
+ {
+  "id": "MP01",
+  "nombre": "Mango Kent fresco",
+  "tipo": "MP",
+  "unidad": "kg",
+  "stock_minimo": 2500,
+  "costo_unit": 1.2,
+  "precio_venta": null
+ },
+ {
+  "id": "MP02",
+  "nombre": "Azúcar rubia",
+  "tipo": "MP",
+  "unidad": "kg",
+  "stock_minimo": 300,
+  "costo_unit": 3.2,
+  "precio_venta": null
+ },
+ {
+  "id": "MP03",
+  "nombre": "Ácido cítrico",
+  "tipo": "MP",
+  "unidad": "kg",
+  "stock_minimo": 8,
+  "costo_unit": 9.5,
+  "precio_venta": null
+ },
+ {
+  "id": "MP04",
+  "nombre": "Frasco de vidrio 500 g",
+  "tipo": "MP",
+  "unidad": "unid",
+  "stock_minimo": 600,
+  "costo_unit": 1.1,
+  "precio_venta": null
+ },
+ {
+  "id": "MP05",
+  "nombre": "Bolsa de empaque",
+  "tipo": "MP",
+  "unidad": "unid",
+  "stock_minimo": 1200,
+  "costo_unit": 0.25,
+  "precio_venta": null
+ },
+ {
+  "id": "MP06",
+  "nombre": "Caja de cartón",
+  "tipo": "MP",
+  "unidad": "unid",
+  "stock_minimo": 120,
+  "costo_unit": 1.8,
+  "precio_venta": null
+ },
+ {
+  "id": "PT01",
+  "nombre": "Pulpa de mango congelada 1 kg",
+  "tipo": "PT",
+  "unidad": "bolsa",
+  "stock_minimo": 400,
+  "costo_unit": 4.2,
+  "precio_venta": 7.5
+ },
+ {
+  "id": "PT02",
+  "nombre": "Mermelada de mango 500 g",
+  "tipo": "PT",
+  "unidad": "frasco",
+  "stock_minimo": 200,
+  "costo_unit": 5.1,
+  "precio_venta": 9.0
+ },
+ {
+  "id": "PT03",
+  "nombre": "Mango deshidratado 100 g",
+  "tipo": "PT",
+  "unidad": "bolsa",
+  "stock_minimo": 150,
+  "costo_unit": 3.8,
+  "precio_venta": 7.0
+ }
+]

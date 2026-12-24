@@ -1,0 +1,62 @@
+[
+ {
+  "id": "T01",
+  "nombre": "Lucía Ramos",
+  "cargo": "Gerente general",
+  "area": "Gerencia"
+ },
+ {
+  "id": "T02",
+  "nombre": "Carlos Vílchez",
+  "cargo": "Jefe de administración",
+  "area": "Administración"
+ },
+ {
+  "id": "T03",
+  "nombre": "María Chunga",
+  "cargo": "Asistente administrativa",
+  "area": "Administración"
+ },
+ {
+  "id": "T04",
+  "nombre": "Jorge Sosa",
+  "cargo": "Analista de finanzas",
+  "area": "Finanzas"
+ },
+ {
+  "id": "T05",
+  "nombre": "Rosa Querevalú",
+  "cargo": "Asistente de compras",
+  "area": "Compras"
+ },
+ {
+  "id": "T06",
+  "nombre": "Luis Eche",
+  "cargo": "Jefe de almacén",
+  "area": "Almacén"
+ },
+ {
+  "id": "T07",
+  "nombre": "Pedro Zapata",
+  "cargo": "Jefe de producción",
+  "area": "Producción"
+ },
+ {
+  "id": "T08",
+  "nombre": "Ana Ipanaqué",
+  "cargo": "Supervisora de planta",
+  "area": "Producción"
+ },
+ {
+  "id": "T09",
+  "nombre": "Diego Ruiz",
+  "cargo": "Asistente de calidad",
+  "area": "Calidad"
+ },
+ {
+  "id": "T10",
+  "nombre": "Karina Silva",
+  "cargo": "Ejecutiva de ventas",
+  "area": "Ventas"
+ }
+]

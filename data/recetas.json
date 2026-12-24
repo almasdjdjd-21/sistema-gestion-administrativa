@@ -1,0 +1,57 @@
+[
+ {
+  "producto": "PT01",
+  "insumo": "MP01",
+  "cantidad": 1.6
+ },
+ {
+  "producto": "PT01",
+  "insumo": "MP05",
+  "cantidad": 1
+ },
+ {
+  "producto": "PT01",
+  "insumo": "MP06",
+  "cantidad": 0.05
+ },
+ {
+  "producto": "PT02",
+  "insumo": "MP01",
+  "cantidad": 0.45
+ },
+ {
+  "producto": "PT02",
+  "insumo": "MP02",
+  "cantidad": 0.25
+ },
+ {
+  "producto": "PT02",
+  "insumo": "MP03",
+  "cantidad": 0.002
+ },
+ {
+  "producto": "PT02",
+  "insumo": "MP04",
+  "cantidad": 1
+ },
+ {
+  "producto": "PT02",
+  "insumo": "MP06",
+  "cantidad": 0.0833
+ },
+ {
+  "producto": "PT03",
+  "insumo": "MP01",
+  "cantidad": 1.0
+ },
+ {
+  "producto": "PT03",
+  "insumo": "MP05",
+  "cantidad": 1
+ },
+ {
+  "producto": "PT03",
+  "insumo": "MP06",
+  "cantidad": 0.02
+ }
+]

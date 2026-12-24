@@ -1,0 +1,1577 @@
+[
+ {
+  "id": "MV-0001",
+  "fecha": "2026-01-01",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Bodegas Unidas Piura (ficticio)",
+  "monto": 3075.0,
+  "documento": "F001-00001"
+ },
+ {
+  "id": "MV-0002",
+  "fecha": "2026-01-01",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Supermercados del Norte (ficticio)",
+  "monto": 1701.0,
+  "documento": "F001-00002"
+ },
+ {
+  "id": "MV-0003",
+  "fecha": "2026-01-01",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Bodegas Unidas Piura (ficticio)",
+  "monto": 896.0,
+  "documento": "F001-00003"
+ },
+ {
+  "id": "MV-0004",
+  "fecha": "2026-01-03",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Supermercados del Norte (ficticio)",
+  "monto": 2175.0,
+  "documento": "F001-00004"
+ },
+ {
+  "id": "MV-0005",
+  "fecha": "2026-01-03",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Distribuidora La Costeña (ficticio)",
+  "monto": 999.0,
+  "documento": "F001-00005"
+ },
+ {
+  "id": "MV-0006",
+  "fecha": "2026-01-03",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Supermercados del Norte (ficticio)",
+  "monto": 679.0,
+  "documento": "F001-00006"
+ },
+ {
+  "id": "MV-0007",
+  "fecha": "2026-01-03",
+  "tipo": "Gasto",
+  "categoria": "C06",
+  "descripcion": "Flete de reparto semanal",
+  "monto": 910,
+  "documento": "GR-0103"
+ },
+ {
+  "id": "MV-0008",
+  "fecha": "2026-01-05",
+  "tipo": "Gasto",
+  "categoria": "C05",
+  "descripcion": "Alquiler de planta enero",
+  "monto": 4000,
+  "documento": "CON-01761"
+ },
+ {
+  "id": "MV-0009",
+  "fecha": "2026-01-07",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra mango kent fresco · OC-0001",
+  "monto": 3624.42,
+  "documento": "F003-1445"
+ },
+ {
+  "id": "MV-0010",
+  "fecha": "2026-01-08",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Distribuidora La Costeña (ficticio)",
+  "monto": 3937.5,
+  "documento": "F001-00007"
+ },
+ {
+  "id": "MV-0011",
+  "fecha": "2026-01-08",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Bodegas Unidas Piura (ficticio)",
+  "monto": 1764.0,
+  "documento": "F001-00008"
+ },
+ {
+  "id": "MV-0012",
+  "fecha": "2026-01-10",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra ácido cítrico · OC-0003",
+  "monto": 50.35,
+  "documento": "F007-3806"
+ },
+ {
+  "id": "MV-0013",
+  "fecha": "2026-01-10",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Supermercados del Norte (ficticio)",
+  "monto": 2970.0,
+  "documento": "F001-00009"
+ },
+ {
+  "id": "MV-0014",
+  "fecha": "2026-01-10",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Distribuidora La Costeña (ficticio)",
+  "monto": 1899.0,
+  "documento": "F001-00010"
+ },
+ {
+  "id": "MV-0015",
+  "fecha": "2026-01-10",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Supermercados del Norte (ficticio)",
+  "monto": 938.0,
+  "documento": "F001-00011"
+ },
+ {
+  "id": "MV-0016",
+  "fecha": "2026-01-10",
+  "tipo": "Gasto",
+  "categoria": "C06",
+  "descripcion": "Flete de reparto semanal",
+  "monto": 860,
+  "documento": "GR-0110"
+ },
+ {
+  "id": "MV-0017",
+  "fecha": "2026-01-12",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra azúcar rubia · OC-0002",
+  "monto": 2040.55,
+  "documento": "F005-2047"
+ },
+ {
+  "id": "MV-0018",
+  "fecha": "2026-01-12",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra bolsa de empaque · OC-0005",
+  "monto": 1044.8,
+  "documento": "F005-6154"
+ },
+ {
+  "id": "MV-0019",
+  "fecha": "2026-01-12",
+  "tipo": "Gasto",
+  "categoria": "C08",
+  "descripcion": "Internet, telefonía y agua",
+  "monto": 1200,
+  "documento": "REC-01265"
+ },
+ {
+  "id": "MV-0020",
+  "fecha": "2026-01-13",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra frasco de vidrio 500 g · OC-0004",
+  "monto": 1631.4,
+  "documento": "F005-5196"
+ },
+ {
+  "id": "MV-0021",
+  "fecha": "2026-01-13",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra caja de cartón · OC-0006",
+  "monto": 1133.8,
+  "documento": "F002-1227"
+ },
+ {
+  "id": "MV-0022",
+  "fecha": "2026-01-13",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Minimarket San Miguel (ficticio)",
+  "monto": 3255.0,
+  "documento": "F001-00012"
+ },
+ {
+  "id": "MV-0023",
+  "fecha": "2026-01-13",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Supermercados del Norte (ficticio)",
+  "monto": 1593.0,
+  "documento": "F001-00013"
+ },
+ {
+  "id": "MV-0024",
+  "fecha": "2026-01-13",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Distribuidora La Costeña (ficticio)",
+  "monto": 721.0,
+  "documento": "F001-00014"
+ },
+ {
+  "id": "MV-0025",
+  "fecha": "2026-01-14",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra mango kent fresco · OC-0007",
+  "monto": 3839.36,
+  "documento": "F001-6077"
+ },
+ {
+  "id": "MV-0026",
+  "fecha": "2026-01-15",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Bodegas Unidas Piura (ficticio)",
+  "monto": 3795.0,
+  "documento": "F001-00015"
+ },
+ {
+  "id": "MV-0027",
+  "fecha": "2026-01-15",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Exportadora Andes Fruit (ficticio)",
+  "monto": 1377.0,
+  "documento": "F001-00016"
+ },
+ {
+  "id": "MV-0028",
+  "fecha": "2026-01-15",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Distribuidora La Costeña (ficticio)",
+  "monto": 819.0,
+  "documento": "F001-00017"
+ },
+ {
+  "id": "MV-0029",
+  "fecha": "2026-01-17",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Bodegas Unidas Piura (ficticio)",
+  "monto": 3840.0,
+  "documento": "F001-00018"
+ },
+ {
+  "id": "MV-0030",
+  "fecha": "2026-01-17",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Minimarket San Miguel (ficticio)",
+  "monto": 1845.0,
+  "documento": "F001-00019"
+ },
+ {
+  "id": "MV-0031",
+  "fecha": "2026-01-17",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Minimarket San Miguel (ficticio)",
+  "monto": 847.0,
+  "documento": "F001-00020"
+ },
+ {
+  "id": "MV-0032",
+  "fecha": "2026-01-17",
+  "tipo": "Gasto",
+  "categoria": "C06",
+  "descripcion": "Flete de reparto semanal",
+  "monto": 780,
+  "documento": "GR-0117"
+ },
+ {
+  "id": "MV-0033",
+  "fecha": "2026-01-18",
+  "tipo": "Gasto",
+  "categoria": "C04",
+  "descripcion": "Energía eléctrica enero",
+  "monto": 5850,
+  "documento": "REC-01853"
+ },
+ {
+  "id": "MV-0034",
+  "fecha": "2026-01-20",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Supermercados del Norte (ficticio)",
+  "monto": 3885.0,
+  "documento": "F001-00021"
+ },
+ {
+  "id": "MV-0035",
+  "fecha": "2026-01-20",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Minimarket San Miguel (ficticio)",
+  "monto": 1557.0,
+  "documento": "F001-00022"
+ },
+ {
+  "id": "MV-0036",
+  "fecha": "2026-01-20",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Supermercados del Norte (ficticio)",
+  "monto": 805.0,
+  "documento": "F001-00023"
+ },
+ {
+  "id": "MV-0037",
+  "fecha": "2026-01-20",
+  "tipo": "Gasto",
+  "categoria": "C07",
+  "descripcion": "Mantenimiento de equipos de planta",
+  "monto": 1650,
+  "documento": "FAC-01404"
+ },
+ {
+  "id": "MV-0038",
+  "fecha": "2026-01-21",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra mango kent fresco · OC-0008",
+  "monto": 3537.13,
+  "documento": "F007-6224"
+ },
+ {
+  "id": "MV-0039",
+  "fecha": "2026-01-22",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Supermercados del Norte (ficticio)",
+  "monto": 3000.0,
+  "documento": "F001-00024"
+ },
+ {
+  "id": "MV-0040",
+  "fecha": "2026-01-22",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Minimarket San Miguel (ficticio)",
+  "monto": 1440.0,
+  "documento": "F001-00025"
+ },
+ {
+  "id": "MV-0041",
+  "fecha": "2026-01-22",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Minimarket San Miguel (ficticio)",
+  "monto": 924.0,
+  "documento": "F001-00026"
+ },
+ {
+  "id": "MV-0042",
+  "fecha": "2026-01-22",
+  "tipo": "Gasto",
+  "categoria": "C09",
+  "descripcion": "Útiles, trámites y gastos de oficina",
+  "monto": 1380,
+  "documento": "BOL-01129"
+ },
+ {
+  "id": "MV-0043",
+  "fecha": "2026-01-24",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Exportadora Andes Fruit (ficticio)",
+  "monto": 3375.0,
+  "documento": "F001-00027"
+ },
+ {
+  "id": "MV-0044",
+  "fecha": "2026-01-24",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Distribuidora La Costeña (ficticio)",
+  "monto": 1827.0,
+  "documento": "F001-00028"
+ },
+ {
+  "id": "MV-0045",
+  "fecha": "2026-01-24",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Supermercados del Norte (ficticio)",
+  "monto": 770.0,
+  "documento": "F001-00029"
+ },
+ {
+  "id": "MV-0046",
+  "fecha": "2026-01-24",
+  "tipo": "Gasto",
+  "categoria": "C06",
+  "descripcion": "Flete de reparto semanal",
+  "monto": 910,
+  "documento": "GR-0124"
+ },
+ {
+  "id": "MV-0047",
+  "fecha": "2026-01-25",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra frasco de vidrio 500 g · OC-0009",
+  "monto": 1343.16,
+  "documento": "F005-3419"
+ },
+ {
+  "id": "MV-0048",
+  "fecha": "2026-01-27",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra bolsa de empaque · OC-0010",
+  "monto": 956.84,
+  "documento": "F004-1382"
+ },
+ {
+  "id": "MV-0049",
+  "fecha": "2026-01-27",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Bodegas Unidas Piura (ficticio)",
+  "monto": 2835.0,
+  "documento": "F001-00030"
+ },
+ {
+  "id": "MV-0050",
+  "fecha": "2026-01-27",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Minimarket San Miguel (ficticio)",
+  "monto": 1692.0,
+  "documento": "F001-00031"
+ },
+ {
+  "id": "MV-0051",
+  "fecha": "2026-01-27",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Distribuidora La Costeña (ficticio)",
+  "monto": 1057.0,
+  "documento": "F001-00032"
+ },
+ {
+  "id": "MV-0052",
+  "fecha": "2026-01-28",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra mango kent fresco · OC-0011",
+  "monto": 3698.7,
+  "documento": "F002-3937"
+ },
+ {
+  "id": "MV-0053",
+  "fecha": "2026-01-29",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Supermercados del Norte (ficticio)",
+  "monto": 3285.0,
+  "documento": "F001-00033"
+ },
+ {
+  "id": "MV-0054",
+  "fecha": "2026-01-29",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Distribuidora La Costeña (ficticio)",
+  "monto": 1800.0,
+  "documento": "F001-00034"
+ },
+ {
+  "id": "MV-0055",
+  "fecha": "2026-01-29",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Distribuidora La Costeña (ficticio)",
+  "monto": 875.0,
+  "documento": "F001-00035"
+ },
+ {
+  "id": "MV-0056",
+  "fecha": "2026-01-31",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Distribuidora La Costeña (ficticio)",
+  "monto": 4275.0,
+  "documento": "F001-00036"
+ },
+ {
+  "id": "MV-0057",
+  "fecha": "2026-01-31",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Minimarket San Miguel (ficticio)",
+  "monto": 1755.0,
+  "documento": "F001-00037"
+ },
+ {
+  "id": "MV-0058",
+  "fecha": "2026-01-31",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Distribuidora La Costeña (ficticio)",
+  "monto": 826.0,
+  "documento": "F001-00038"
+ },
+ {
+  "id": "MV-0059",
+  "fecha": "2026-01-31",
+  "tipo": "Gasto",
+  "categoria": "C03",
+  "descripcion": "Planilla de enero",
+  "monto": 28000,
+  "documento": "PLA-2026-01"
+ },
+ {
+  "id": "MV-0060",
+  "fecha": "2026-01-31",
+  "tipo": "Gasto",
+  "categoria": "C06",
+  "descripcion": "Flete de reparto semanal",
+  "monto": 860,
+  "documento": "GR-0131"
+ },
+ {
+  "id": "MV-0061",
+  "fecha": "2026-02-03",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Exportadora Andes Fruit (ficticio)",
+  "monto": 3502.5,
+  "documento": "F001-00039"
+ },
+ {
+  "id": "MV-0062",
+  "fecha": "2026-02-03",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Exportadora Andes Fruit (ficticio)",
+  "monto": 1746.0,
+  "documento": "F001-00040"
+ },
+ {
+  "id": "MV-0063",
+  "fecha": "2026-02-03",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Bodegas Unidas Piura (ficticio)",
+  "monto": 1036.0,
+  "documento": "F001-00041"
+ },
+ {
+  "id": "MV-0064",
+  "fecha": "2026-02-04",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra mango kent fresco · OC-0012",
+  "monto": 4066.92,
+  "documento": "F005-4078"
+ },
+ {
+  "id": "MV-0065",
+  "fecha": "2026-02-05",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Supermercados del Norte (ficticio)",
+  "monto": 3862.5,
+  "documento": "F001-00042"
+ },
+ {
+  "id": "MV-0066",
+  "fecha": "2026-02-05",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Supermercados del Norte (ficticio)",
+  "monto": 1809.0,
+  "documento": "F001-00043"
+ },
+ {
+  "id": "MV-0067",
+  "fecha": "2026-02-05",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Bodegas Unidas Piura (ficticio)",
+  "monto": 812.0,
+  "documento": "F001-00044"
+ },
+ {
+  "id": "MV-0068",
+  "fecha": "2026-02-05",
+  "tipo": "Gasto",
+  "categoria": "C05",
+  "descripcion": "Alquiler de planta febrero",
+  "monto": 4000,
+  "documento": "CON-02848"
+ },
+ {
+  "id": "MV-0069",
+  "fecha": "2026-02-07",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra ácido cítrico · OC-0014",
+  "monto": 49.55,
+  "documento": "F001-9739"
+ },
+ {
+  "id": "MV-0070",
+  "fecha": "2026-02-07",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra caja de cartón · OC-0017",
+  "monto": 1188.46,
+  "documento": "F004-6025"
+ },
+ {
+  "id": "MV-0071",
+  "fecha": "2026-02-07",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Exportadora Andes Fruit (ficticio)",
+  "monto": 3675.0,
+  "documento": "F001-00045"
+ },
+ {
+  "id": "MV-0072",
+  "fecha": "2026-02-07",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Bodegas Unidas Piura (ficticio)",
+  "monto": 1620.0,
+  "documento": "F001-00046"
+ },
+ {
+  "id": "MV-0073",
+  "fecha": "2026-02-07",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Distribuidora La Costeña (ficticio)",
+  "monto": 1001.0,
+  "documento": "F001-00047"
+ },
+ {
+  "id": "MV-0074",
+  "fecha": "2026-02-07",
+  "tipo": "Gasto",
+  "categoria": "C06",
+  "descripcion": "Flete de reparto semanal",
+  "monto": 780,
+  "documento": "GR-0207"
+ },
+ {
+  "id": "MV-0075",
+  "fecha": "2026-02-10",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra frasco de vidrio 500 g · OC-0015",
+  "monto": 1716.6,
+  "documento": "F002-3324"
+ },
+ {
+  "id": "MV-0076",
+  "fecha": "2026-02-10",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Minimarket San Miguel (ficticio)",
+  "monto": 3915.0,
+  "documento": "F001-00048"
+ },
+ {
+  "id": "MV-0077",
+  "fecha": "2026-02-10",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Minimarket San Miguel (ficticio)",
+  "monto": 1323.0,
+  "documento": "F001-00049"
+ },
+ {
+  "id": "MV-0078",
+  "fecha": "2026-02-10",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Bodegas Unidas Piura (ficticio)",
+  "monto": 714.0,
+  "documento": "F001-00050"
+ },
+ {
+  "id": "MV-0079",
+  "fecha": "2026-02-11",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra azúcar rubia · OC-0013",
+  "monto": 2164.24,
+  "documento": "F004-3657"
+ },
+ {
+  "id": "MV-0080",
+  "fecha": "2026-02-11",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra mango kent fresco · OC-0018",
+  "monto": 4164.6,
+  "documento": "F005-5838"
+ },
+ {
+  "id": "MV-0081",
+  "fecha": "2026-02-12",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra bolsa de empaque · OC-0016",
+  "monto": 1029.2,
+  "documento": "F001-8864"
+ },
+ {
+  "id": "MV-0082",
+  "fecha": "2026-02-12",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Bodegas Unidas Piura (ficticio)",
+  "monto": 4282.5,
+  "documento": "F001-00051"
+ },
+ {
+  "id": "MV-0083",
+  "fecha": "2026-02-12",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Bodegas Unidas Piura (ficticio)",
+  "monto": 1476.0,
+  "documento": "F001-00052"
+ },
+ {
+  "id": "MV-0084",
+  "fecha": "2026-02-12",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Minimarket San Miguel (ficticio)",
+  "monto": 714.0,
+  "documento": "F001-00053"
+ },
+ {
+  "id": "MV-0085",
+  "fecha": "2026-02-12",
+  "tipo": "Gasto",
+  "categoria": "C08",
+  "descripcion": "Internet, telefonía y agua",
+  "monto": 1220,
+  "documento": "REC-02652"
+ },
+ {
+  "id": "MV-0086",
+  "fecha": "2026-02-14",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Supermercados del Norte (ficticio)",
+  "monto": 3817.5,
+  "documento": "F001-00054"
+ },
+ {
+  "id": "MV-0087",
+  "fecha": "2026-02-14",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Supermercados del Norte (ficticio)",
+  "monto": 1953.0,
+  "documento": "F001-00055"
+ },
+ {
+  "id": "MV-0088",
+  "fecha": "2026-02-14",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Distribuidora La Costeña (ficticio)",
+  "monto": 840.0,
+  "documento": "F001-00056"
+ },
+ {
+  "id": "MV-0089",
+  "fecha": "2026-02-14",
+  "tipo": "Gasto",
+  "categoria": "C06",
+  "descripcion": "Flete de reparto semanal",
+  "monto": 820,
+  "documento": "GR-0214"
+ },
+ {
+  "id": "MV-0090",
+  "fecha": "2026-02-17",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Distribuidora La Costeña (ficticio)",
+  "monto": 2580.0,
+  "documento": "F001-00057"
+ },
+ {
+  "id": "MV-0091",
+  "fecha": "2026-02-17",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Minimarket San Miguel (ficticio)",
+  "monto": 1440.0,
+  "documento": "F001-00058"
+ },
+ {
+  "id": "MV-0092",
+  "fecha": "2026-02-17",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Supermercados del Norte (ficticio)",
+  "monto": 882.0,
+  "documento": "F001-00059"
+ },
+ {
+  "id": "MV-0093",
+  "fecha": "2026-02-18",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra mango kent fresco · OC-0019",
+  "monto": 4074.51,
+  "documento": "F007-5301"
+ },
+ {
+  "id": "MV-0094",
+  "fecha": "2026-02-18",
+  "tipo": "Gasto",
+  "categoria": "C04",
+  "descripcion": "Energía eléctrica febrero",
+  "monto": 6120,
+  "documento": "REC-02610"
+ },
+ {
+  "id": "MV-0095",
+  "fecha": "2026-02-19",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Exportadora Andes Fruit (ficticio)",
+  "monto": 3840.0,
+  "documento": "F001-00060"
+ },
+ {
+  "id": "MV-0096",
+  "fecha": "2026-02-19",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Minimarket San Miguel (ficticio)",
+  "monto": 2007.0,
+  "documento": "F001-00061"
+ },
+ {
+  "id": "MV-0097",
+  "fecha": "2026-02-19",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Supermercados del Norte (ficticio)",
+  "monto": 728.0,
+  "documento": "F001-00062"
+ },
+ {
+  "id": "MV-0098",
+  "fecha": "2026-02-20",
+  "tipo": "Gasto",
+  "categoria": "C07",
+  "descripcion": "Mantenimiento de equipos de planta",
+  "monto": 1900,
+  "documento": "FAC-02331"
+ },
+ {
+  "id": "MV-0099",
+  "fecha": "2026-02-21",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Exportadora Andes Fruit (ficticio)",
+  "monto": 3067.5,
+  "documento": "F001-00063"
+ },
+ {
+  "id": "MV-0100",
+  "fecha": "2026-02-21",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Minimarket San Miguel (ficticio)",
+  "monto": 1719.0,
+  "documento": "F001-00064"
+ },
+ {
+  "id": "MV-0101",
+  "fecha": "2026-02-21",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Exportadora Andes Fruit (ficticio)",
+  "monto": 819.0,
+  "documento": "F001-00065"
+ },
+ {
+  "id": "MV-0102",
+  "fecha": "2026-02-21",
+  "tipo": "Gasto",
+  "categoria": "C06",
+  "descripcion": "Flete de reparto semanal",
+  "monto": 910,
+  "documento": "GR-0221"
+ },
+ {
+  "id": "MV-0103",
+  "fecha": "2026-02-22",
+  "tipo": "Gasto",
+  "categoria": "C09",
+  "descripcion": "Útiles, trámites y gastos de oficina",
+  "monto": 1440,
+  "documento": "BOL-02421"
+ },
+ {
+  "id": "MV-0104",
+  "fecha": "2026-02-23",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra frasco de vidrio 500 g · OC-0020",
+  "monto": 1388.88,
+  "documento": "F003-4219"
+ },
+ {
+  "id": "MV-0105",
+  "fecha": "2026-02-24",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra bolsa de empaque · OC-0021",
+  "monto": 973.56,
+  "documento": "F008-4607"
+ },
+ {
+  "id": "MV-0106",
+  "fecha": "2026-02-24",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Minimarket San Miguel (ficticio)",
+  "monto": 3187.5,
+  "documento": "F001-00066"
+ },
+ {
+  "id": "MV-0107",
+  "fecha": "2026-02-24",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Minimarket San Miguel (ficticio)",
+  "monto": 1899.0,
+  "documento": "F001-00067"
+ },
+ {
+  "id": "MV-0108",
+  "fecha": "2026-02-24",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Bodegas Unidas Piura (ficticio)",
+  "monto": 854.0,
+  "documento": "F001-00068"
+ },
+ {
+  "id": "MV-0109",
+  "fecha": "2026-02-25",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra mango kent fresco · OC-0022",
+  "monto": 3725.1,
+  "documento": "F007-4487"
+ },
+ {
+  "id": "MV-0110",
+  "fecha": "2026-02-26",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Exportadora Andes Fruit (ficticio)",
+  "monto": 3292.5,
+  "documento": "F001-00069"
+ },
+ {
+  "id": "MV-0111",
+  "fecha": "2026-02-26",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Bodegas Unidas Piura (ficticio)",
+  "monto": 1539.0,
+  "documento": "F001-00070"
+ },
+ {
+  "id": "MV-0112",
+  "fecha": "2026-02-26",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Distribuidora La Costeña (ficticio)",
+  "monto": 931.0,
+  "documento": "F001-00071"
+ },
+ {
+  "id": "MV-0113",
+  "fecha": "2026-02-28",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Exportadora Andes Fruit (ficticio)",
+  "monto": 3255.0,
+  "documento": "F001-00072"
+ },
+ {
+  "id": "MV-0114",
+  "fecha": "2026-02-28",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Exportadora Andes Fruit (ficticio)",
+  "monto": 1809.0,
+  "documento": "F001-00073"
+ },
+ {
+  "id": "MV-0115",
+  "fecha": "2026-02-28",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Minimarket San Miguel (ficticio)",
+  "monto": 707.0,
+  "documento": "F001-00074"
+ },
+ {
+  "id": "MV-0116",
+  "fecha": "2026-02-28",
+  "tipo": "Gasto",
+  "categoria": "C03",
+  "descripcion": "Planilla de febrero",
+  "monto": 28000,
+  "documento": "PLA-2026-02"
+ },
+ {
+  "id": "MV-0117",
+  "fecha": "2026-02-28",
+  "tipo": "Gasto",
+  "categoria": "C06",
+  "descripcion": "Flete de reparto semanal",
+  "monto": 910,
+  "documento": "GR-0228"
+ },
+ {
+  "id": "MV-0118",
+  "fecha": "2026-03-03",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Exportadora Andes Fruit (ficticio)",
+  "monto": 3315.0,
+  "documento": "F001-00075"
+ },
+ {
+  "id": "MV-0119",
+  "fecha": "2026-03-03",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Bodegas Unidas Piura (ficticio)",
+  "monto": 2007.0,
+  "documento": "F001-00076"
+ },
+ {
+  "id": "MV-0120",
+  "fecha": "2026-03-03",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Exportadora Andes Fruit (ficticio)",
+  "monto": 896.0,
+  "documento": "F001-00077"
+ },
+ {
+  "id": "MV-0121",
+  "fecha": "2026-03-04",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra mango kent fresco · OC-0023",
+  "monto": 3497.11,
+  "documento": "F006-6414"
+ },
+ {
+  "id": "MV-0122",
+  "fecha": "2026-03-05",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Exportadora Andes Fruit (ficticio)",
+  "monto": 3435.0,
+  "documento": "F001-00078"
+ },
+ {
+  "id": "MV-0123",
+  "fecha": "2026-03-05",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Exportadora Andes Fruit (ficticio)",
+  "monto": 1962.0,
+  "documento": "F001-00079"
+ },
+ {
+  "id": "MV-0124",
+  "fecha": "2026-03-05",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Supermercados del Norte (ficticio)",
+  "monto": 826.0,
+  "documento": "F001-00080"
+ },
+ {
+  "id": "MV-0125",
+  "fecha": "2026-03-05",
+  "tipo": "Gasto",
+  "categoria": "C05",
+  "descripcion": "Alquiler de planta marzo",
+  "monto": 4000,
+  "documento": "CON-03875"
+ },
+ {
+  "id": "MV-0126",
+  "fecha": "2026-03-07",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Supermercados del Norte (ficticio)",
+  "monto": 3217.5,
+  "documento": "F001-00081"
+ },
+ {
+  "id": "MV-0127",
+  "fecha": "2026-03-07",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Exportadora Andes Fruit (ficticio)",
+  "monto": 1908.0,
+  "documento": "F001-00082"
+ },
+ {
+  "id": "MV-0128",
+  "fecha": "2026-03-07",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Bodegas Unidas Piura (ficticio)",
+  "monto": 889.0,
+  "documento": "F001-00083"
+ },
+ {
+  "id": "MV-0129",
+  "fecha": "2026-03-07",
+  "tipo": "Gasto",
+  "categoria": "C06",
+  "descripcion": "Flete de reparto semanal",
+  "monto": 860,
+  "documento": "GR-0307"
+ },
+ {
+  "id": "MV-0130",
+  "fecha": "2026-03-08",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra caja de cartón · OC-0028",
+  "monto": 1133.08,
+  "documento": "F002-4074"
+ },
+ {
+  "id": "MV-0131",
+  "fecha": "2026-03-09",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra azúcar rubia · OC-0024",
+  "monto": 1996.86,
+  "documento": "F009-1186"
+ },
+ {
+  "id": "MV-0132",
+  "fecha": "2026-03-09",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra ácido cítrico · OC-0025",
+  "monto": 46.17,
+  "documento": "F002-3553"
+ },
+ {
+  "id": "MV-0133",
+  "fecha": "2026-03-10",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Distribuidora La Costeña (ficticio)",
+  "monto": 3307.5,
+  "documento": "F001-00084"
+ },
+ {
+  "id": "MV-0134",
+  "fecha": "2026-03-10",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Distribuidora La Costeña (ficticio)",
+  "monto": 2025.0,
+  "documento": "F001-00085"
+ },
+ {
+  "id": "MV-0135",
+  "fecha": "2026-03-10",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Distribuidora La Costeña (ficticio)",
+  "monto": 924.0,
+  "documento": "F001-00086"
+ },
+ {
+  "id": "MV-0136",
+  "fecha": "2026-03-11",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra frasco de vidrio 500 g · OC-0026",
+  "monto": 1848.0,
+  "documento": "F005-2380"
+ },
+ {
+  "id": "MV-0137",
+  "fecha": "2026-03-11",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra mango kent fresco · OC-0029",
+  "monto": 3476.52,
+  "documento": "F007-9549"
+ },
+ {
+  "id": "MV-0138",
+  "fecha": "2026-03-12",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra bolsa de empaque · OC-0027",
+  "monto": 1120.0,
+  "documento": "F001-4035"
+ },
+ {
+  "id": "MV-0139",
+  "fecha": "2026-03-12",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Bodegas Unidas Piura (ficticio)",
+  "monto": 3330.0,
+  "documento": "F001-00087"
+ },
+ {
+  "id": "MV-0140",
+  "fecha": "2026-03-12",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Exportadora Andes Fruit (ficticio)",
+  "monto": 1692.0,
+  "documento": "F001-00088"
+ },
+ {
+  "id": "MV-0141",
+  "fecha": "2026-03-12",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Minimarket San Miguel (ficticio)",
+  "monto": 1029.0,
+  "documento": "F001-00089"
+ },
+ {
+  "id": "MV-0142",
+  "fecha": "2026-03-12",
+  "tipo": "Gasto",
+  "categoria": "C08",
+  "descripcion": "Internet, telefonía y agua",
+  "monto": 1240,
+  "documento": "REC-03137"
+ },
+ {
+  "id": "MV-0143",
+  "fecha": "2026-03-14",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Exportadora Andes Fruit (ficticio)",
+  "monto": 3195.0,
+  "documento": "F001-00090"
+ },
+ {
+  "id": "MV-0144",
+  "fecha": "2026-03-14",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Minimarket San Miguel (ficticio)",
+  "monto": 1494.0,
+  "documento": "F001-00091"
+ },
+ {
+  "id": "MV-0145",
+  "fecha": "2026-03-14",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Exportadora Andes Fruit (ficticio)",
+  "monto": 889.0,
+  "documento": "F001-00092"
+ },
+ {
+  "id": "MV-0146",
+  "fecha": "2026-03-14",
+  "tipo": "Gasto",
+  "categoria": "C06",
+  "descripcion": "Flete de reparto semanal",
+  "monto": 860,
+  "documento": "GR-0314"
+ },
+ {
+  "id": "MV-0147",
+  "fecha": "2026-03-17",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Supermercados del Norte (ficticio)",
+  "monto": 3142.5,
+  "documento": "F001-00093"
+ },
+ {
+  "id": "MV-0148",
+  "fecha": "2026-03-17",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Supermercados del Norte (ficticio)",
+  "monto": 1935.0,
+  "documento": "F001-00094"
+ },
+ {
+  "id": "MV-0149",
+  "fecha": "2026-03-17",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Bodegas Unidas Piura (ficticio)",
+  "monto": 973.0,
+  "documento": "F001-00095"
+ },
+ {
+  "id": "MV-0150",
+  "fecha": "2026-03-18",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra mango kent fresco · OC-0030",
+  "monto": 3471.59,
+  "documento": "F009-5892"
+ },
+ {
+  "id": "MV-0151",
+  "fecha": "2026-03-18",
+  "tipo": "Gasto",
+  "categoria": "C04",
+  "descripcion": "Energía eléctrica marzo",
+  "monto": 7480,
+  "documento": "REC-03634"
+ },
+ {
+  "id": "MV-0152",
+  "fecha": "2026-03-19",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Bodegas Unidas Piura (ficticio)",
+  "monto": 3082.5,
+  "documento": "F001-00096"
+ },
+ {
+  "id": "MV-0153",
+  "fecha": "2026-03-19",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Distribuidora La Costeña (ficticio)",
+  "monto": 1971.0,
+  "documento": "F001-00097"
+ },
+ {
+  "id": "MV-0154",
+  "fecha": "2026-03-19",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Bodegas Unidas Piura (ficticio)",
+  "monto": 980.0,
+  "documento": "F001-00098"
+ },
+ {
+  "id": "MV-0155",
+  "fecha": "2026-03-20",
+  "tipo": "Gasto",
+  "categoria": "C07",
+  "descripcion": "Mantenimiento de equipos de planta",
+  "monto": 3250,
+  "documento": "FAC-03319"
+ },
+ {
+  "id": "MV-0156",
+  "fecha": "2026-03-21",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Distribuidora La Costeña (ficticio)",
+  "monto": 2857.5,
+  "documento": "F001-00099"
+ },
+ {
+  "id": "MV-0157",
+  "fecha": "2026-03-21",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Bodegas Unidas Piura (ficticio)",
+  "monto": 1503.0,
+  "documento": "F001-00100"
+ },
+ {
+  "id": "MV-0158",
+  "fecha": "2026-03-21",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Distribuidora La Costeña (ficticio)",
+  "monto": 1022.0,
+  "documento": "F001-00101"
+ },
+ {
+  "id": "MV-0159",
+  "fecha": "2026-03-21",
+  "tipo": "Gasto",
+  "categoria": "C06",
+  "descripcion": "Flete de reparto semanal",
+  "monto": 820,
+  "documento": "GR-0321"
+ },
+ {
+  "id": "MV-0160",
+  "fecha": "2026-03-22",
+  "tipo": "Gasto",
+  "categoria": "C09",
+  "descripcion": "Útiles, trámites y gastos de oficina",
+  "monto": 1500,
+  "documento": "BOL-03910"
+ },
+ {
+  "id": "MV-0161",
+  "fecha": "2026-03-24",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra bolsa de empaque · OC-0032",
+  "monto": 1064.0,
+  "documento": "F005-9004"
+ },
+ {
+  "id": "MV-0162",
+  "fecha": "2026-03-24",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Minimarket San Miguel (ficticio)",
+  "monto": 3015.0,
+  "documento": "F001-00102"
+ },
+ {
+  "id": "MV-0163",
+  "fecha": "2026-03-24",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Exportadora Andes Fruit (ficticio)",
+  "monto": 1611.0,
+  "documento": "F001-00103"
+ },
+ {
+  "id": "MV-0164",
+  "fecha": "2026-03-24",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Bodegas Unidas Piura (ficticio)",
+  "monto": 896.0,
+  "documento": "F001-00104"
+ },
+ {
+  "id": "MV-0165",
+  "fecha": "2026-03-25",
+  "tipo": "Gasto",
+  "categoria": "C02",
+  "descripcion": "Compra mango kent fresco · OC-0033",
+  "monto": 3811.52,
+  "documento": "F004-3490"
+ },
+ {
+  "id": "MV-0166",
+  "fecha": "2026-03-26",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Supermercados del Norte (ficticio)",
+  "monto": 3810.0,
+  "documento": "F001-00105"
+ },
+ {
+  "id": "MV-0167",
+  "fecha": "2026-03-26",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mermelada de mango 500 g · Minimarket San Miguel (ficticio)",
+  "monto": 1539.0,
+  "documento": "F001-00106"
+ },
+ {
+  "id": "MV-0168",
+  "fecha": "2026-03-26",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Distribuidora La Costeña (ficticio)",
+  "monto": 1050.0,
+  "documento": "F001-00107"
+ },
+ {
+  "id": "MV-0169",
+  "fecha": "2026-03-28",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Distribuidora La Costeña (ficticio)",
+  "monto": 3007.5,
+  "documento": "F001-00108"
+ },
+ {
+  "id": "MV-0170",
+  "fecha": "2026-03-28",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Distribuidora La Costeña (ficticio)",
+  "monto": 721.0,
+  "documento": "F001-00109"
+ },
+ {
+  "id": "MV-0171",
+  "fecha": "2026-03-28",
+  "tipo": "Gasto",
+  "categoria": "C06",
+  "descripcion": "Flete de reparto semanal",
+  "monto": 820,
+  "documento": "GR-0328"
+ },
+ {
+  "id": "MV-0172",
+  "fecha": "2026-03-31",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta pulpa de mango congelada 1 kg · Bodegas Unidas Piura (ficticio)",
+  "monto": 3435.0,
+  "documento": "F001-00110"
+ },
+ {
+  "id": "MV-0173",
+  "fecha": "2026-03-31",
+  "tipo": "Ingreso",
+  "categoria": "C01",
+  "descripcion": "Venta mango deshidratado 100 g · Supermercados del Norte (ficticio)",
+  "monto": 903.0,
+  "documento": "F001-00111"
+ },
+ {
+  "id": "MV-0174",
+  "fecha": "2026-03-31",
+  "tipo": "Gasto",
+  "categoria": "C03",
+  "descripcion": "Planilla de marzo",
+  "monto": 29400,
+  "documento": "PLA-2026-03"
+ },
+ {
+  "id": "MV-0175",
+  "fecha": "2026-03-28",
+  "tipo": "Gasto",
+  "categoria": "C09",
+  "descripcion": "Compra de útiles de limpieza (falta comprobante)",
+  "monto": 145.5,
+  "documento": ""
+ }
+]

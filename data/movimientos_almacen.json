@@ -1,0 +1,2828 @@
+[
+ {
+  "id": "MA-0001",
+  "fecha": "2025-12-31",
+  "producto": "MP01",
+  "tipo": "Entrada",
+  "cantidad": 4000,
+  "referencia": "Saldo inicial",
+  "observacion": "Inventario al 31 de diciembre de 2025"
+ },
+ {
+  "id": "MA-0002",
+  "fecha": "2025-12-31",
+  "producto": "MP02",
+  "tipo": "Entrada",
+  "cantidad": 500,
+  "referencia": "Saldo inicial",
+  "observacion": "Inventario al 31 de diciembre de 2025"
+ },
+ {
+  "id": "MA-0003",
+  "fecha": "2025-12-31",
+  "producto": "MP03",
+  "tipo": "Entrada",
+  "cantidad": 15,
+  "referencia": "Saldo inicial",
+  "observacion": "Inventario al 31 de diciembre de 2025"
+ },
+ {
+  "id": "MA-0004",
+  "fecha": "2025-12-31",
+  "producto": "MP04",
+  "tipo": "Entrada",
+  "cantidad": 1500,
+  "referencia": "Saldo inicial",
+  "observacion": "Inventario al 31 de diciembre de 2025"
+ },
+ {
+  "id": "MA-0005",
+  "fecha": "2025-12-31",
+  "producto": "MP05",
+  "tipo": "Entrada",
+  "cantidad": 3500,
+  "referencia": "Saldo inicial",
+  "observacion": "Inventario al 31 de diciembre de 2025"
+ },
+ {
+  "id": "MA-0006",
+  "fecha": "2025-12-31",
+  "producto": "MP06",
+  "tipo": "Entrada",
+  "cantidad": 300,
+  "referencia": "Saldo inicial",
+  "observacion": "Inventario al 31 de diciembre de 2025"
+ },
+ {
+  "id": "MA-0007",
+  "fecha": "2025-12-31",
+  "producto": "PT01",
+  "tipo": "Entrada",
+  "cantidad": 900,
+  "referencia": "Saldo inicial",
+  "observacion": "Inventario al 31 de diciembre de 2025"
+ },
+ {
+  "id": "MA-0008",
+  "fecha": "2025-12-31",
+  "producto": "PT02",
+  "tipo": "Entrada",
+  "cantidad": 400,
+  "referencia": "Saldo inicial",
+  "observacion": "Inventario al 31 de diciembre de 2025"
+ },
+ {
+  "id": "MA-0009",
+  "fecha": "2025-12-31",
+  "producto": "PT03",
+  "tipo": "Entrada",
+  "cantidad": 300,
+  "referencia": "Saldo inicial",
+  "observacion": "Inventario al 31 de diciembre de 2025"
+ },
+ {
+  "id": "MA-0010",
+  "fecha": "2026-01-01",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 410,
+  "referencia": "F001-00001",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0011",
+  "fecha": "2026-01-01",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 189,
+  "referencia": "F001-00002",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0012",
+  "fecha": "2026-01-01",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 128,
+  "referencia": "F001-00003",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0013",
+  "fecha": "2026-01-03",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 290,
+  "referencia": "F001-00004",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0014",
+  "fecha": "2026-01-03",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 111,
+  "referencia": "F001-00005",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0015",
+  "fecha": "2026-01-03",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 97,
+  "referencia": "F001-00006",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0016",
+  "fecha": "2026-01-07",
+  "producto": "MP01",
+  "tipo": "Entrada",
+  "cantidad": 2900,
+  "referencia": "OC-0001",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0017",
+  "fecha": "2026-01-09",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 2168.0,
+  "referencia": "OP-001",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0018",
+  "fecha": "2026-01-09",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 1355,
+  "referencia": "OP-001",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0019",
+  "fecha": "2026-01-09",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 67.75,
+  "referencia": "OP-001",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0020",
+  "fecha": "2026-01-09",
+  "producto": "PT01",
+  "tipo": "Entrada",
+  "cantidad": 1355,
+  "referencia": "OP-001",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0021",
+  "fecha": "2026-01-08",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 262.8,
+  "referencia": "OP-002",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0022",
+  "fecha": "2026-01-08",
+  "producto": "MP02",
+  "tipo": "Salida",
+  "cantidad": 146.0,
+  "referencia": "OP-002",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0023",
+  "fecha": "2026-01-08",
+  "producto": "MP03",
+  "tipo": "Salida",
+  "cantidad": 1.168,
+  "referencia": "OP-002",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0024",
+  "fecha": "2026-01-08",
+  "producto": "MP04",
+  "tipo": "Salida",
+  "cantidad": 584,
+  "referencia": "OP-002",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0025",
+  "fecha": "2026-01-08",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 48.667,
+  "referencia": "OP-002",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0026",
+  "fecha": "2026-01-08",
+  "producto": "PT02",
+  "tipo": "Entrada",
+  "cantidad": 584,
+  "referencia": "OP-002",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0027",
+  "fecha": "2026-01-08",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 525,
+  "referencia": "F001-00007",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0028",
+  "fecha": "2026-01-08",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 196,
+  "referencia": "F001-00008",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0029",
+  "fecha": "2026-01-09",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 399.0,
+  "referencia": "OP-003",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0030",
+  "fecha": "2026-01-09",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 399,
+  "referencia": "OP-003",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0031",
+  "fecha": "2026-01-09",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 7.98,
+  "referencia": "OP-003",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0032",
+  "fecha": "2026-01-09",
+  "producto": "PT03",
+  "tipo": "Entrada",
+  "cantidad": 399,
+  "referencia": "OP-003",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0033",
+  "fecha": "2026-01-10",
+  "producto": "MP03",
+  "tipo": "Entrada",
+  "cantidad": 5,
+  "referencia": "OC-0003",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0034",
+  "fecha": "2026-01-10",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 396,
+  "referencia": "F001-00009",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0035",
+  "fecha": "2026-01-10",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 211,
+  "referencia": "F001-00010",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0036",
+  "fecha": "2026-01-10",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 134,
+  "referencia": "F001-00011",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0037",
+  "fecha": "2026-01-12",
+  "producto": "MP02",
+  "tipo": "Entrada",
+  "cantidad": 650,
+  "referencia": "OC-0002",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0038",
+  "fecha": "2026-01-12",
+  "producto": "MP05",
+  "tipo": "Entrada",
+  "cantidad": 4000,
+  "referencia": "OC-0005",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0039",
+  "fecha": "2026-01-13",
+  "producto": "MP04",
+  "tipo": "Entrada",
+  "cantidad": 1500,
+  "referencia": "OC-0004",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0040",
+  "fecha": "2026-01-13",
+  "producto": "MP06",
+  "tipo": "Entrada",
+  "cantidad": 650,
+  "referencia": "OC-0006",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0041",
+  "fecha": "2026-01-13",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 434,
+  "referencia": "F001-00012",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0042",
+  "fecha": "2026-01-13",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 177,
+  "referencia": "F001-00013",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0043",
+  "fecha": "2026-01-13",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 103,
+  "referencia": "F001-00014",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0044",
+  "fecha": "2026-01-14",
+  "producto": "MP01",
+  "tipo": "Entrada",
+  "cantidad": 3200,
+  "referencia": "OC-0007",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0045",
+  "fecha": "2026-01-14",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 2516.8,
+  "referencia": "OP-004",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0046",
+  "fecha": "2026-01-14",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 1573,
+  "referencia": "OP-004",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0047",
+  "fecha": "2026-01-14",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 78.65,
+  "referencia": "OP-004",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0048",
+  "fecha": "2026-01-14",
+  "producto": "PT01",
+  "tipo": "Entrada",
+  "cantidad": 1573,
+  "referencia": "OP-004",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0049",
+  "fecha": "2026-01-15",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 269.1,
+  "referencia": "OP-005",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0050",
+  "fecha": "2026-01-15",
+  "producto": "MP02",
+  "tipo": "Salida",
+  "cantidad": 149.5,
+  "referencia": "OP-005",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0051",
+  "fecha": "2026-01-15",
+  "producto": "MP03",
+  "tipo": "Salida",
+  "cantidad": 1.196,
+  "referencia": "OP-005",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0052",
+  "fecha": "2026-01-15",
+  "producto": "MP04",
+  "tipo": "Salida",
+  "cantidad": 598,
+  "referencia": "OP-005",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0053",
+  "fecha": "2026-01-15",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 49.833,
+  "referencia": "OP-005",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0054",
+  "fecha": "2026-01-15",
+  "producto": "PT02",
+  "tipo": "Entrada",
+  "cantidad": 598,
+  "referencia": "OP-005",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0055",
+  "fecha": "2026-01-15",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 506,
+  "referencia": "F001-00015",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0056",
+  "fecha": "2026-01-15",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 153,
+  "referencia": "F001-00016",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0057",
+  "fecha": "2026-01-15",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 117,
+  "referencia": "F001-00017",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0058",
+  "fecha": "2026-01-16",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 513.0,
+  "referencia": "OP-006",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0059",
+  "fecha": "2026-01-16",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 513,
+  "referencia": "OP-006",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0060",
+  "fecha": "2026-01-16",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 10.26,
+  "referencia": "OP-006",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0061",
+  "fecha": "2026-01-16",
+  "producto": "PT03",
+  "tipo": "Entrada",
+  "cantidad": 513,
+  "referencia": "OP-006",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0062",
+  "fecha": "2026-01-17",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 512,
+  "referencia": "F001-00018",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0063",
+  "fecha": "2026-01-17",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 205,
+  "referencia": "F001-00019",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0064",
+  "fecha": "2026-01-17",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 121,
+  "referencia": "F001-00020",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0065",
+  "fecha": "2026-01-20",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 518,
+  "referencia": "F001-00021",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0066",
+  "fecha": "2026-01-20",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 173,
+  "referencia": "F001-00022",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0067",
+  "fecha": "2026-01-20",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 115,
+  "referencia": "F001-00023",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0068",
+  "fecha": "2026-01-21",
+  "producto": "MP01",
+  "tipo": "Entrada",
+  "cantidad": 2900,
+  "referencia": "OC-0008",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0069",
+  "fecha": "2026-01-21",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 2456.0,
+  "referencia": "OP-007",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0070",
+  "fecha": "2026-01-21",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 1535,
+  "referencia": "OP-007",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0071",
+  "fecha": "2026-01-21",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 76.75,
+  "referencia": "OP-007",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0072",
+  "fecha": "2026-01-21",
+  "producto": "PT01",
+  "tipo": "Entrada",
+  "cantidad": 1535,
+  "referencia": "OP-007",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0073",
+  "fecha": "2026-01-23",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 231.75,
+  "referencia": "OP-008",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0074",
+  "fecha": "2026-01-23",
+  "producto": "MP02",
+  "tipo": "Salida",
+  "cantidad": 128.75,
+  "referencia": "OP-008",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0075",
+  "fecha": "2026-01-23",
+  "producto": "MP03",
+  "tipo": "Salida",
+  "cantidad": 1.03,
+  "referencia": "OP-008",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0076",
+  "fecha": "2026-01-23",
+  "producto": "MP04",
+  "tipo": "Salida",
+  "cantidad": 515,
+  "referencia": "OP-008",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0077",
+  "fecha": "2026-01-23",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 42.917,
+  "referencia": "OP-008",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0078",
+  "fecha": "2026-01-23",
+  "producto": "PT02",
+  "tipo": "Entrada",
+  "cantidad": 515,
+  "referencia": "OP-008",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0079",
+  "fecha": "2026-01-22",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 400,
+  "referencia": "F001-00024",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0080",
+  "fecha": "2026-01-22",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 160,
+  "referencia": "F001-00025",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0081",
+  "fecha": "2026-01-22",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 132,
+  "referencia": "F001-00026",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0082",
+  "fecha": "2026-01-23",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 449.0,
+  "referencia": "OP-009",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0083",
+  "fecha": "2026-01-23",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 449,
+  "referencia": "OP-009",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0084",
+  "fecha": "2026-01-23",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 8.98,
+  "referencia": "OP-009",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0085",
+  "fecha": "2026-01-23",
+  "producto": "PT03",
+  "tipo": "Entrada",
+  "cantidad": 449,
+  "referencia": "OP-009",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0086",
+  "fecha": "2026-01-24",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 450,
+  "referencia": "F001-00027",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0087",
+  "fecha": "2026-01-24",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 203,
+  "referencia": "F001-00028",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0088",
+  "fecha": "2026-01-24",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 110,
+  "referencia": "F001-00029",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0089",
+  "fecha": "2026-01-25",
+  "producto": "MP04",
+  "tipo": "Entrada",
+  "cantidad": 1200,
+  "referencia": "OC-0009",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0090",
+  "fecha": "2026-01-27",
+  "producto": "MP05",
+  "tipo": "Entrada",
+  "cantidad": 3800,
+  "referencia": "OC-0010",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0091",
+  "fecha": "2026-01-27",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 378,
+  "referencia": "F001-00030",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0092",
+  "fecha": "2026-01-27",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 188,
+  "referencia": "F001-00031",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0093",
+  "fecha": "2026-01-27",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 151,
+  "referencia": "F001-00032",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0094",
+  "fecha": "2026-01-28",
+  "producto": "MP01",
+  "tipo": "Entrada",
+  "cantidad": 3000,
+  "referencia": "OC-0011",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0095",
+  "fecha": "2026-01-29",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 2262.4,
+  "referencia": "OP-010",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0096",
+  "fecha": "2026-01-29",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 1414,
+  "referencia": "OP-010",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0097",
+  "fecha": "2026-01-29",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 70.7,
+  "referencia": "OP-010",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0098",
+  "fecha": "2026-01-29",
+  "producto": "PT01",
+  "tipo": "Entrada",
+  "cantidad": 1414,
+  "referencia": "OP-010",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0099",
+  "fecha": "2026-01-29",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 263.25,
+  "referencia": "OP-011",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0100",
+  "fecha": "2026-01-29",
+  "producto": "MP02",
+  "tipo": "Salida",
+  "cantidad": 146.25,
+  "referencia": "OP-011",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0101",
+  "fecha": "2026-01-29",
+  "producto": "MP03",
+  "tipo": "Salida",
+  "cantidad": 1.17,
+  "referencia": "OP-011",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0102",
+  "fecha": "2026-01-29",
+  "producto": "MP04",
+  "tipo": "Salida",
+  "cantidad": 585,
+  "referencia": "OP-011",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0103",
+  "fecha": "2026-01-29",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 48.75,
+  "referencia": "OP-011",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0104",
+  "fecha": "2026-01-29",
+  "producto": "PT02",
+  "tipo": "Entrada",
+  "cantidad": 585,
+  "referencia": "OP-011",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0105",
+  "fecha": "2026-01-29",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 438,
+  "referencia": "F001-00033",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0106",
+  "fecha": "2026-01-29",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 200,
+  "referencia": "F001-00034",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0107",
+  "fecha": "2026-01-29",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 125,
+  "referencia": "F001-00035",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0108",
+  "fecha": "2026-01-31",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 406.0,
+  "referencia": "OP-012",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0109",
+  "fecha": "2026-01-31",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 406,
+  "referencia": "OP-012",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0110",
+  "fecha": "2026-01-31",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 8.12,
+  "referencia": "OP-012",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0111",
+  "fecha": "2026-01-31",
+  "producto": "PT03",
+  "tipo": "Entrada",
+  "cantidad": 406,
+  "referencia": "OP-012",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0112",
+  "fecha": "2026-01-31",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 570,
+  "referencia": "F001-00036",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0113",
+  "fecha": "2026-01-31",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 195,
+  "referencia": "F001-00037",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0114",
+  "fecha": "2026-01-31",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 118,
+  "referencia": "F001-00038",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0115",
+  "fecha": "2026-02-03",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 467,
+  "referencia": "F001-00039",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0116",
+  "fecha": "2026-02-03",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 194,
+  "referencia": "F001-00040",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0117",
+  "fecha": "2026-02-03",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 148,
+  "referencia": "F001-00041",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0118",
+  "fecha": "2026-02-04",
+  "producto": "MP01",
+  "tipo": "Entrada",
+  "cantidad": 3300,
+  "referencia": "OC-0012",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0119",
+  "fecha": "2026-02-05",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 2108.8,
+  "referencia": "OP-013",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0120",
+  "fecha": "2026-02-05",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 1318,
+  "referencia": "OP-013",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0121",
+  "fecha": "2026-02-05",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 65.9,
+  "referencia": "OP-013",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0122",
+  "fecha": "2026-02-05",
+  "producto": "PT01",
+  "tipo": "Entrada",
+  "cantidad": 1318,
+  "referencia": "OP-013",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0123",
+  "fecha": "2026-02-05",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 225.45,
+  "referencia": "OP-014",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0124",
+  "fecha": "2026-02-05",
+  "producto": "MP02",
+  "tipo": "Salida",
+  "cantidad": 125.25,
+  "referencia": "OP-014",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0125",
+  "fecha": "2026-02-05",
+  "producto": "MP03",
+  "tipo": "Salida",
+  "cantidad": 1.002,
+  "referencia": "OP-014",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0126",
+  "fecha": "2026-02-05",
+  "producto": "MP04",
+  "tipo": "Salida",
+  "cantidad": 501,
+  "referencia": "OP-014",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0127",
+  "fecha": "2026-02-05",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 41.75,
+  "referencia": "OP-014",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0128",
+  "fecha": "2026-02-05",
+  "producto": "PT02",
+  "tipo": "Entrada",
+  "cantidad": 501,
+  "referencia": "OP-014",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0129",
+  "fecha": "2026-02-05",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 515,
+  "referencia": "F001-00042",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0130",
+  "fecha": "2026-02-05",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 201,
+  "referencia": "F001-00043",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0131",
+  "fecha": "2026-02-05",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 116,
+  "referencia": "F001-00044",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0132",
+  "fecha": "2026-02-06",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 494.0,
+  "referencia": "OP-015",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0133",
+  "fecha": "2026-02-06",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 494,
+  "referencia": "OP-015",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0134",
+  "fecha": "2026-02-06",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 9.88,
+  "referencia": "OP-015",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0135",
+  "fecha": "2026-02-06",
+  "producto": "PT03",
+  "tipo": "Entrada",
+  "cantidad": 494,
+  "referencia": "OP-015",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0136",
+  "fecha": "2026-02-07",
+  "producto": "MP03",
+  "tipo": "Entrada",
+  "cantidad": 5,
+  "referencia": "OC-0014",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0137",
+  "fecha": "2026-02-07",
+  "producto": "MP06",
+  "tipo": "Entrada",
+  "cantidad": 650,
+  "referencia": "OC-0017",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0138",
+  "fecha": "2026-02-07",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 490,
+  "referencia": "F001-00045",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0139",
+  "fecha": "2026-02-07",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 180,
+  "referencia": "F001-00046",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0140",
+  "fecha": "2026-02-07",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 143,
+  "referencia": "F001-00047",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0141",
+  "fecha": "2026-02-10",
+  "producto": "MP04",
+  "tipo": "Entrada",
+  "cantidad": 1500,
+  "referencia": "OC-0015",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0142",
+  "fecha": "2026-02-10",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 522,
+  "referencia": "F001-00048",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0143",
+  "fecha": "2026-02-10",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 147,
+  "referencia": "F001-00049",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0144",
+  "fecha": "2026-02-10",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 102,
+  "referencia": "F001-00050",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0145",
+  "fecha": "2026-02-11",
+  "producto": "MP02",
+  "tipo": "Entrada",
+  "cantidad": 650,
+  "referencia": "OC-0013",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0146",
+  "fecha": "2026-02-11",
+  "producto": "MP01",
+  "tipo": "Entrada",
+  "cantidad": 3300,
+  "referencia": "OC-0018",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0147",
+  "fecha": "2026-02-11",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 2160.0,
+  "referencia": "OP-016",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0148",
+  "fecha": "2026-02-11",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 1350,
+  "referencia": "OP-016",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0149",
+  "fecha": "2026-02-11",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 67.5,
+  "referencia": "OP-016",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0150",
+  "fecha": "2026-02-11",
+  "producto": "PT01",
+  "tipo": "Entrada",
+  "cantidad": 1350,
+  "referencia": "OP-016",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0151",
+  "fecha": "2026-02-12",
+  "producto": "MP05",
+  "tipo": "Entrada",
+  "cantidad": 4000,
+  "referencia": "OC-0016",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0152",
+  "fecha": "2026-02-12",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 315.45,
+  "referencia": "OP-017",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0153",
+  "fecha": "2026-02-12",
+  "producto": "MP02",
+  "tipo": "Salida",
+  "cantidad": 175.25,
+  "referencia": "OP-017",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0154",
+  "fecha": "2026-02-12",
+  "producto": "MP03",
+  "tipo": "Salida",
+  "cantidad": 1.402,
+  "referencia": "OP-017",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0155",
+  "fecha": "2026-02-12",
+  "producto": "MP04",
+  "tipo": "Salida",
+  "cantidad": 701,
+  "referencia": "OP-017",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0156",
+  "fecha": "2026-02-12",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 58.417,
+  "referencia": "OP-017",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0157",
+  "fecha": "2026-02-12",
+  "producto": "PT02",
+  "tipo": "Entrada",
+  "cantidad": 701,
+  "referencia": "OP-017",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0158",
+  "fecha": "2026-02-12",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 571,
+  "referencia": "F001-00051",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0159",
+  "fecha": "2026-02-12",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 164,
+  "referencia": "F001-00052",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0160",
+  "fecha": "2026-02-12",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 102,
+  "referencia": "F001-00053",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0161",
+  "fecha": "2026-02-13",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 265.0,
+  "referencia": "OP-018",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0162",
+  "fecha": "2026-02-13",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 265,
+  "referencia": "OP-018",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0163",
+  "fecha": "2026-02-13",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 5.3,
+  "referencia": "OP-018",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0164",
+  "fecha": "2026-02-13",
+  "producto": "PT03",
+  "tipo": "Entrada",
+  "cantidad": 265,
+  "referencia": "OP-018",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0165",
+  "fecha": "2026-02-14",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 509,
+  "referencia": "F001-00054",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0166",
+  "fecha": "2026-02-14",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 217,
+  "referencia": "F001-00055",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0167",
+  "fecha": "2026-02-14",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 120,
+  "referencia": "F001-00056",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0168",
+  "fecha": "2026-02-17",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 344,
+  "referencia": "F001-00057",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0169",
+  "fecha": "2026-02-17",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 160,
+  "referencia": "F001-00058",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0170",
+  "fecha": "2026-02-17",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 126,
+  "referencia": "F001-00059",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0171",
+  "fecha": "2026-02-18",
+  "producto": "MP01",
+  "tipo": "Entrada",
+  "cantidad": 3300,
+  "referencia": "OC-0019",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0172",
+  "fecha": "2026-02-19",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 2153.6,
+  "referencia": "OP-019",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0173",
+  "fecha": "2026-02-19",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 1346,
+  "referencia": "OP-019",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0174",
+  "fecha": "2026-02-19",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 67.3,
+  "referencia": "OP-019",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0175",
+  "fecha": "2026-02-19",
+  "producto": "PT01",
+  "tipo": "Entrada",
+  "cantidad": 1346,
+  "referencia": "OP-019",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0176",
+  "fecha": "2026-02-19",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 258.75,
+  "referencia": "OP-020",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0177",
+  "fecha": "2026-02-19",
+  "producto": "MP02",
+  "tipo": "Salida",
+  "cantidad": 143.75,
+  "referencia": "OP-020",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0178",
+  "fecha": "2026-02-19",
+  "producto": "MP03",
+  "tipo": "Salida",
+  "cantidad": 1.15,
+  "referencia": "OP-020",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0179",
+  "fecha": "2026-02-19",
+  "producto": "MP04",
+  "tipo": "Salida",
+  "cantidad": 575,
+  "referencia": "OP-020",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0180",
+  "fecha": "2026-02-19",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 47.917,
+  "referencia": "OP-020",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0181",
+  "fecha": "2026-02-19",
+  "producto": "PT02",
+  "tipo": "Entrada",
+  "cantidad": 575,
+  "referencia": "OP-020",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0182",
+  "fecha": "2026-02-19",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 512,
+  "referencia": "F001-00060",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0183",
+  "fecha": "2026-02-19",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 223,
+  "referencia": "F001-00061",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0184",
+  "fecha": "2026-02-19",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 104,
+  "referencia": "F001-00062",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0185",
+  "fecha": "2026-02-22",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 371.0,
+  "referencia": "OP-021",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0186",
+  "fecha": "2026-02-22",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 371,
+  "referencia": "OP-021",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0187",
+  "fecha": "2026-02-22",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 7.42,
+  "referencia": "OP-021",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0188",
+  "fecha": "2026-02-22",
+  "producto": "PT03",
+  "tipo": "Entrada",
+  "cantidad": 371,
+  "referencia": "OP-021",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0189",
+  "fecha": "2026-02-21",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 409,
+  "referencia": "F001-00063",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0190",
+  "fecha": "2026-02-21",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 191,
+  "referencia": "F001-00064",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0191",
+  "fecha": "2026-02-21",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 117,
+  "referencia": "F001-00065",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0192",
+  "fecha": "2026-02-23",
+  "producto": "MP04",
+  "tipo": "Entrada",
+  "cantidad": 1200,
+  "referencia": "OC-0020",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0193",
+  "fecha": "2026-02-24",
+  "producto": "MP05",
+  "tipo": "Entrada",
+  "cantidad": 3800,
+  "referencia": "OC-0021",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0194",
+  "fecha": "2026-02-24",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 425,
+  "referencia": "F001-00066",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0195",
+  "fecha": "2026-02-24",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 211,
+  "referencia": "F001-00067",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0196",
+  "fecha": "2026-02-24",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 122,
+  "referencia": "F001-00068",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0197",
+  "fecha": "2026-02-25",
+  "producto": "MP01",
+  "tipo": "Entrada",
+  "cantidad": 3000,
+  "referencia": "OC-0022",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0198",
+  "fecha": "2026-02-25",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 2379.2,
+  "referencia": "OP-022",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0199",
+  "fecha": "2026-02-25",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 1487,
+  "referencia": "OP-022",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0200",
+  "fecha": "2026-02-25",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 74.35,
+  "referencia": "OP-022",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0201",
+  "fecha": "2026-02-25",
+  "producto": "PT01",
+  "tipo": "Entrada",
+  "cantidad": 1487,
+  "referencia": "OP-022",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0202",
+  "fecha": "2026-02-26",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 248.4,
+  "referencia": "OP-023",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0203",
+  "fecha": "2026-02-26",
+  "producto": "MP02",
+  "tipo": "Salida",
+  "cantidad": 138.0,
+  "referencia": "OP-023",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0204",
+  "fecha": "2026-02-26",
+  "producto": "MP03",
+  "tipo": "Salida",
+  "cantidad": 1.104,
+  "referencia": "OP-023",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0205",
+  "fecha": "2026-02-26",
+  "producto": "MP04",
+  "tipo": "Salida",
+  "cantidad": 552,
+  "referencia": "OP-023",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0206",
+  "fecha": "2026-02-26",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 46.0,
+  "referencia": "OP-023",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0207",
+  "fecha": "2026-02-26",
+  "producto": "PT02",
+  "tipo": "Entrada",
+  "cantidad": 552,
+  "referencia": "OP-023",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0208",
+  "fecha": "2026-02-26",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 439,
+  "referencia": "F001-00069",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0209",
+  "fecha": "2026-02-26",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 171,
+  "referencia": "F001-00070",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0210",
+  "fecha": "2026-02-26",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 133,
+  "referencia": "F001-00071",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0211",
+  "fecha": "2026-02-27",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 482.0,
+  "referencia": "OP-024",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0212",
+  "fecha": "2026-02-27",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 482,
+  "referencia": "OP-024",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0213",
+  "fecha": "2026-02-27",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 9.64,
+  "referencia": "OP-024",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0214",
+  "fecha": "2026-02-27",
+  "producto": "PT03",
+  "tipo": "Entrada",
+  "cantidad": 482,
+  "referencia": "OP-024",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0215",
+  "fecha": "2026-02-28",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 434,
+  "referencia": "F001-00072",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0216",
+  "fecha": "2026-02-28",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 201,
+  "referencia": "F001-00073",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0217",
+  "fecha": "2026-02-28",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 101,
+  "referencia": "F001-00074",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0218",
+  "fecha": "2026-03-03",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 442,
+  "referencia": "F001-00075",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0219",
+  "fecha": "2026-03-03",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 223,
+  "referencia": "F001-00076",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0220",
+  "fecha": "2026-03-03",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 128,
+  "referencia": "F001-00077",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0221",
+  "fecha": "2026-03-04",
+  "producto": "MP01",
+  "tipo": "Entrada",
+  "cantidad": 2900,
+  "referencia": "OC-0023",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0222",
+  "fecha": "2026-03-04",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 2372.8,
+  "referencia": "OP-025",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0223",
+  "fecha": "2026-03-04",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 1483,
+  "referencia": "OP-025",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0224",
+  "fecha": "2026-03-04",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 74.15,
+  "referencia": "OP-025",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0225",
+  "fecha": "2026-03-04",
+  "producto": "PT01",
+  "tipo": "Entrada",
+  "cantidad": 1483,
+  "referencia": "OP-025",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0226",
+  "fecha": "2026-03-05",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 292.95,
+  "referencia": "OP-026",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0227",
+  "fecha": "2026-03-05",
+  "producto": "MP02",
+  "tipo": "Salida",
+  "cantidad": 162.75,
+  "referencia": "OP-026",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0228",
+  "fecha": "2026-03-05",
+  "producto": "MP03",
+  "tipo": "Salida",
+  "cantidad": 1.302,
+  "referencia": "OP-026",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0229",
+  "fecha": "2026-03-05",
+  "producto": "MP04",
+  "tipo": "Salida",
+  "cantidad": 651,
+  "referencia": "OP-026",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0230",
+  "fecha": "2026-03-05",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 54.25,
+  "referencia": "OP-026",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0231",
+  "fecha": "2026-03-05",
+  "producto": "PT02",
+  "tipo": "Entrada",
+  "cantidad": 651,
+  "referencia": "OP-026",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0232",
+  "fecha": "2026-03-05",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 458,
+  "referencia": "F001-00078",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0233",
+  "fecha": "2026-03-05",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 218,
+  "referencia": "F001-00079",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0234",
+  "fecha": "2026-03-05",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 118,
+  "referencia": "F001-00080",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0235",
+  "fecha": "2026-03-07",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 449.0,
+  "referencia": "OP-027",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0236",
+  "fecha": "2026-03-07",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 449,
+  "referencia": "OP-027",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0237",
+  "fecha": "2026-03-07",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 8.98,
+  "referencia": "OP-027",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0238",
+  "fecha": "2026-03-07",
+  "producto": "PT03",
+  "tipo": "Entrada",
+  "cantidad": 449,
+  "referencia": "OP-027",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0239",
+  "fecha": "2026-03-07",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 429,
+  "referencia": "F001-00081",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0240",
+  "fecha": "2026-03-07",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 212,
+  "referencia": "F001-00082",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0241",
+  "fecha": "2026-03-07",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 127,
+  "referencia": "F001-00083",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0242",
+  "fecha": "2026-03-08",
+  "producto": "MP06",
+  "tipo": "Entrada",
+  "cantidad": 650,
+  "referencia": "OC-0028",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0243",
+  "fecha": "2026-03-09",
+  "producto": "MP02",
+  "tipo": "Entrada",
+  "cantidad": 650,
+  "referencia": "OC-0024",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0244",
+  "fecha": "2026-03-09",
+  "producto": "MP03",
+  "tipo": "Entrada",
+  "cantidad": 5,
+  "referencia": "OC-0025",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0245",
+  "fecha": "2026-03-10",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 441,
+  "referencia": "F001-00084",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0246",
+  "fecha": "2026-03-10",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 225,
+  "referencia": "F001-00085",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0247",
+  "fecha": "2026-03-10",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 132,
+  "referencia": "F001-00086",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0248",
+  "fecha": "2026-03-11",
+  "producto": "MP04",
+  "tipo": "Entrada",
+  "cantidad": 1500,
+  "referencia": "OC-0026",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0249",
+  "fecha": "2026-03-11",
+  "producto": "MP01",
+  "tipo": "Entrada",
+  "cantidad": 2900,
+  "referencia": "OC-0029",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0250",
+  "fecha": "2026-03-11",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 1980.8,
+  "referencia": "OP-028",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0251",
+  "fecha": "2026-03-11",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 1238,
+  "referencia": "OP-028",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0252",
+  "fecha": "2026-03-11",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 61.9,
+  "referencia": "OP-028",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0253",
+  "fecha": "2026-03-11",
+  "producto": "PT01",
+  "tipo": "Entrada",
+  "cantidad": 1238,
+  "referencia": "OP-028",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0254",
+  "fecha": "2026-03-12",
+  "producto": "MP05",
+  "tipo": "Entrada",
+  "cantidad": 4000,
+  "referencia": "OC-0027",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0255",
+  "fecha": "2026-03-12",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 308.25,
+  "referencia": "OP-029",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0256",
+  "fecha": "2026-03-12",
+  "producto": "MP02",
+  "tipo": "Salida",
+  "cantidad": 171.25,
+  "referencia": "OP-029",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0257",
+  "fecha": "2026-03-12",
+  "producto": "MP03",
+  "tipo": "Salida",
+  "cantidad": 1.37,
+  "referencia": "OP-029",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0258",
+  "fecha": "2026-03-12",
+  "producto": "MP04",
+  "tipo": "Salida",
+  "cantidad": 685,
+  "referencia": "OP-029",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0259",
+  "fecha": "2026-03-12",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 57.083,
+  "referencia": "OP-029",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0260",
+  "fecha": "2026-03-12",
+  "producto": "PT02",
+  "tipo": "Entrada",
+  "cantidad": 685,
+  "referencia": "OP-029",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0261",
+  "fecha": "2026-03-12",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 444,
+  "referencia": "F001-00087",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0262",
+  "fecha": "2026-03-12",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 188,
+  "referencia": "F001-00088",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0263",
+  "fecha": "2026-03-12",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 147,
+  "referencia": "F001-00089",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0264",
+  "fecha": "2026-03-13",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 353.0,
+  "referencia": "OP-030",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0265",
+  "fecha": "2026-03-13",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 353,
+  "referencia": "OP-030",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0266",
+  "fecha": "2026-03-13",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 7.06,
+  "referencia": "OP-030",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0267",
+  "fecha": "2026-03-13",
+  "producto": "PT03",
+  "tipo": "Entrada",
+  "cantidad": 353,
+  "referencia": "OP-030",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0268",
+  "fecha": "2026-03-14",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 426,
+  "referencia": "F001-00090",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0269",
+  "fecha": "2026-03-14",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 166,
+  "referencia": "F001-00091",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0270",
+  "fecha": "2026-03-14",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 127,
+  "referencia": "F001-00092",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0271",
+  "fecha": "2026-03-17",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 419,
+  "referencia": "F001-00093",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0272",
+  "fecha": "2026-03-17",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 215,
+  "referencia": "F001-00094",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0273",
+  "fecha": "2026-03-17",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 139,
+  "referencia": "F001-00095",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0274",
+  "fecha": "2026-03-18",
+  "producto": "MP01",
+  "tipo": "Entrada",
+  "cantidad": 2900,
+  "referencia": "OC-0030",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0275",
+  "fecha": "2026-03-18",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 2144.0,
+  "referencia": "OP-031",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0276",
+  "fecha": "2026-03-18",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 1340,
+  "referencia": "OP-031",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0277",
+  "fecha": "2026-03-18",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 67.0,
+  "referencia": "OP-031",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0278",
+  "fecha": "2026-03-18",
+  "producto": "PT01",
+  "tipo": "Entrada",
+  "cantidad": 1340,
+  "referencia": "OP-031",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0279",
+  "fecha": "2026-03-19",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 250.65,
+  "referencia": "OP-032",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0280",
+  "fecha": "2026-03-19",
+  "producto": "MP02",
+  "tipo": "Salida",
+  "cantidad": 139.25,
+  "referencia": "OP-032",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0281",
+  "fecha": "2026-03-19",
+  "producto": "MP03",
+  "tipo": "Salida",
+  "cantidad": 1.114,
+  "referencia": "OP-032",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0282",
+  "fecha": "2026-03-19",
+  "producto": "MP04",
+  "tipo": "Salida",
+  "cantidad": 557,
+  "referencia": "OP-032",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0283",
+  "fecha": "2026-03-19",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 46.417,
+  "referencia": "OP-032",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0284",
+  "fecha": "2026-03-19",
+  "producto": "PT02",
+  "tipo": "Entrada",
+  "cantidad": 557,
+  "referencia": "OP-032",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0285",
+  "fecha": "2026-03-19",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 411,
+  "referencia": "F001-00096",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0286",
+  "fecha": "2026-03-19",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 219,
+  "referencia": "F001-00097",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0287",
+  "fecha": "2026-03-19",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 140,
+  "referencia": "F001-00098",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0288",
+  "fecha": "2026-03-21",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 358.0,
+  "referencia": "OP-033",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0289",
+  "fecha": "2026-03-21",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 358,
+  "referencia": "OP-033",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0290",
+  "fecha": "2026-03-21",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 7.16,
+  "referencia": "OP-033",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0291",
+  "fecha": "2026-03-21",
+  "producto": "PT03",
+  "tipo": "Entrada",
+  "cantidad": 358,
+  "referencia": "OP-033",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0292",
+  "fecha": "2026-03-21",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 381,
+  "referencia": "F001-00099",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0293",
+  "fecha": "2026-03-21",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 167,
+  "referencia": "F001-00100",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0294",
+  "fecha": "2026-03-21",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 146,
+  "referencia": "F001-00101",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0295",
+  "fecha": "2026-03-24",
+  "producto": "MP05",
+  "tipo": "Entrada",
+  "cantidad": 3800,
+  "referencia": "OC-0032",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0296",
+  "fecha": "2026-03-24",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 402,
+  "referencia": "F001-00102",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0297",
+  "fecha": "2026-03-24",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 179,
+  "referencia": "F001-00103",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0298",
+  "fecha": "2026-03-24",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 128,
+  "referencia": "F001-00104",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0299",
+  "fecha": "2026-03-25",
+  "producto": "MP01",
+  "tipo": "Entrada",
+  "cantidad": 3200,
+  "referencia": "OC-0033",
+  "observacion": "Recepción de compra"
+ },
+ {
+  "id": "MA-0300",
+  "fecha": "2026-03-26",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 2163.2,
+  "referencia": "OP-034",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0301",
+  "fecha": "2026-03-26",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 1352,
+  "referencia": "OP-034",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0302",
+  "fecha": "2026-03-26",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 67.6,
+  "referencia": "OP-034",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0303",
+  "fecha": "2026-03-26",
+  "producto": "PT01",
+  "tipo": "Entrada",
+  "cantidad": 1352,
+  "referencia": "OP-034",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0304",
+  "fecha": "2026-03-26",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 508,
+  "referencia": "F001-00105",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0305",
+  "fecha": "2026-03-26",
+  "producto": "PT02",
+  "tipo": "Salida",
+  "cantidad": 171,
+  "referencia": "F001-00106",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0306",
+  "fecha": "2026-03-26",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 150,
+  "referencia": "F001-00107",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0307",
+  "fecha": "2026-03-27",
+  "producto": "MP01",
+  "tipo": "Salida",
+  "cantidad": 512.0,
+  "referencia": "OP-036",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0308",
+  "fecha": "2026-03-27",
+  "producto": "MP05",
+  "tipo": "Salida",
+  "cantidad": 512,
+  "referencia": "OP-036",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0309",
+  "fecha": "2026-03-27",
+  "producto": "MP06",
+  "tipo": "Salida",
+  "cantidad": 10.24,
+  "referencia": "OP-036",
+  "observacion": "Consumo de producción"
+ },
+ {
+  "id": "MA-0310",
+  "fecha": "2026-03-27",
+  "producto": "PT03",
+  "tipo": "Entrada",
+  "cantidad": 512,
+  "referencia": "OP-036",
+  "observacion": "Ingreso de producción"
+ },
+ {
+  "id": "MA-0311",
+  "fecha": "2026-03-28",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 401,
+  "referencia": "F001-00108",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0312",
+  "fecha": "2026-03-28",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 103,
+  "referencia": "F001-00109",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0313",
+  "fecha": "2026-03-31",
+  "producto": "PT01",
+  "tipo": "Salida",
+  "cantidad": 458,
+  "referencia": "F001-00110",
+  "observacion": "Venta"
+ },
+ {
+  "id": "MA-0314",
+  "fecha": "2026-03-31",
+  "producto": "PT03",
+  "tipo": "Salida",
+  "cantidad": 129,
+  "referencia": "F001-00111",
+  "observacion": "Venta"
+ }
+]

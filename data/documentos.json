@@ -1,0 +1,1712 @@
+[
+ {
+  "id": "DOC-0001",
+  "tipo": "Factura de venta",
+  "numero": "F001-00001",
+  "fecha": "2026-01-01",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0002",
+  "tipo": "Factura de venta",
+  "numero": "F001-00002",
+  "fecha": "2026-01-01",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0003",
+  "tipo": "Factura de venta",
+  "numero": "F001-00003",
+  "fecha": "2026-01-01",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0004",
+  "tipo": "Factura de venta",
+  "numero": "F001-00004",
+  "fecha": "2026-01-03",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0005",
+  "tipo": "Factura de venta",
+  "numero": "F001-00005",
+  "fecha": "2026-01-03",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0006",
+  "tipo": "Factura de venta",
+  "numero": "F001-00006",
+  "fecha": "2026-01-03",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0007",
+  "tipo": "Contrato",
+  "numero": "CON-01761",
+  "fecha": "2026-01-05",
+  "area": "Administración",
+  "responsable": "T03",
+  "descripcion": "Alquiler de planta enero",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0008",
+  "tipo": "Factura de compra",
+  "numero": "F003-1445",
+  "fecha": "2026-01-07",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Agrícola Valle del Chira S.A.C.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0009",
+  "tipo": "Factura de venta",
+  "numero": "F001-00007",
+  "fecha": "2026-01-08",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0010",
+  "tipo": "Factura de venta",
+  "numero": "F001-00008",
+  "fecha": "2026-01-08",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0011",
+  "tipo": "Factura de compra",
+  "numero": "F007-3806",
+  "fecha": "2026-01-10",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Distribuidora Azucarera Norte S.A.C.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0012",
+  "tipo": "Factura de venta",
+  "numero": "F001-00009",
+  "fecha": "2026-01-10",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0013",
+  "tipo": "Factura de venta",
+  "numero": "F001-00010",
+  "fecha": "2026-01-10",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0014",
+  "tipo": "Factura de venta",
+  "numero": "F001-00011",
+  "fecha": "2026-01-10",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0015",
+  "tipo": "Factura de compra",
+  "numero": "F005-2047",
+  "fecha": "2026-01-12",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Distribuidora Azucarera Norte S.A.C.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0016",
+  "tipo": "Factura de compra",
+  "numero": "F005-6154",
+  "fecha": "2026-01-12",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Envases del Pacífico S.A.C.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0017",
+  "tipo": "Recibo",
+  "numero": "REC-01265",
+  "fecha": "2026-01-12",
+  "area": "Administración",
+  "responsable": "T03",
+  "descripcion": "Internet, telefonía y agua",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0018",
+  "tipo": "Factura de compra",
+  "numero": "F005-5196",
+  "fecha": "2026-01-13",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Envases del Pacífico S.A.C.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0019",
+  "tipo": "Factura de compra",
+  "numero": "F002-1227",
+  "fecha": "2026-01-13",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Cartones Piura E.I.R.L.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0020",
+  "tipo": "Factura de venta",
+  "numero": "F001-00012",
+  "fecha": "2026-01-13",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0021",
+  "tipo": "Factura de venta",
+  "numero": "F001-00013",
+  "fecha": "2026-01-13",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0022",
+  "tipo": "Factura de venta",
+  "numero": "F001-00014",
+  "fecha": "2026-01-13",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0023",
+  "tipo": "Factura de compra",
+  "numero": "F001-6077",
+  "fecha": "2026-01-14",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Fundo Las Lomas E.I.R.L.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0024",
+  "tipo": "Factura de venta",
+  "numero": "F001-00015",
+  "fecha": "2026-01-15",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0025",
+  "tipo": "Factura de venta",
+  "numero": "F001-00016",
+  "fecha": "2026-01-15",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Exportadora Andes Fruit (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0026",
+  "tipo": "Factura de venta",
+  "numero": "F001-00017",
+  "fecha": "2026-01-15",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0027",
+  "tipo": "Factura de venta",
+  "numero": "F001-00018",
+  "fecha": "2026-01-17",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0028",
+  "tipo": "Factura de venta",
+  "numero": "F001-00019",
+  "fecha": "2026-01-17",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0029",
+  "tipo": "Factura de venta",
+  "numero": "F001-00020",
+  "fecha": "2026-01-17",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0030",
+  "tipo": "Recibo",
+  "numero": "REC-01853",
+  "fecha": "2026-01-18",
+  "area": "Administración",
+  "responsable": "T03",
+  "descripcion": "Energía eléctrica enero",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0031",
+  "tipo": "Factura de venta",
+  "numero": "F001-00021",
+  "fecha": "2026-01-20",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0032",
+  "tipo": "Factura de venta",
+  "numero": "F001-00022",
+  "fecha": "2026-01-20",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0033",
+  "tipo": "Factura de venta",
+  "numero": "F001-00023",
+  "fecha": "2026-01-20",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0034",
+  "tipo": "Factura",
+  "numero": "FAC-01404",
+  "fecha": "2026-01-20",
+  "area": "Administración",
+  "responsable": "T03",
+  "descripcion": "Mantenimiento de equipos de planta",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0035",
+  "tipo": "Factura de compra",
+  "numero": "F007-6224",
+  "fecha": "2026-01-21",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Fundo Las Lomas E.I.R.L.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0036",
+  "tipo": "Factura de venta",
+  "numero": "F001-00024",
+  "fecha": "2026-01-22",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0037",
+  "tipo": "Factura de venta",
+  "numero": "F001-00025",
+  "fecha": "2026-01-22",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0038",
+  "tipo": "Factura de venta",
+  "numero": "F001-00026",
+  "fecha": "2026-01-22",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0039",
+  "tipo": "Factura de venta",
+  "numero": "F001-00027",
+  "fecha": "2026-01-24",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Exportadora Andes Fruit (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0040",
+  "tipo": "Factura de venta",
+  "numero": "F001-00028",
+  "fecha": "2026-01-24",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0041",
+  "tipo": "Factura de venta",
+  "numero": "F001-00029",
+  "fecha": "2026-01-24",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0042",
+  "tipo": "Factura de compra",
+  "numero": "F005-3419",
+  "fecha": "2026-01-25",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Envases del Pacífico S.A.C.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0043",
+  "tipo": "Factura de compra",
+  "numero": "F004-1382",
+  "fecha": "2026-01-27",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Envases del Pacífico S.A.C.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0044",
+  "tipo": "Factura de venta",
+  "numero": "F001-00030",
+  "fecha": "2026-01-27",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0045",
+  "tipo": "Factura de venta",
+  "numero": "F001-00031",
+  "fecha": "2026-01-27",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0046",
+  "tipo": "Factura de venta",
+  "numero": "F001-00032",
+  "fecha": "2026-01-27",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0047",
+  "tipo": "Factura de compra",
+  "numero": "F002-3937",
+  "fecha": "2026-01-28",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Fundo Las Lomas E.I.R.L.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0048",
+  "tipo": "Factura de venta",
+  "numero": "F001-00033",
+  "fecha": "2026-01-29",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0049",
+  "tipo": "Factura de venta",
+  "numero": "F001-00034",
+  "fecha": "2026-01-29",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0050",
+  "tipo": "Factura de venta",
+  "numero": "F001-00035",
+  "fecha": "2026-01-29",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0051",
+  "tipo": "Factura de venta",
+  "numero": "F001-00036",
+  "fecha": "2026-01-31",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0052",
+  "tipo": "Factura de venta",
+  "numero": "F001-00037",
+  "fecha": "2026-01-31",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0053",
+  "tipo": "Factura de venta",
+  "numero": "F001-00038",
+  "fecha": "2026-01-31",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0054",
+  "tipo": "Factura de venta",
+  "numero": "F001-00039",
+  "fecha": "2026-02-03",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Exportadora Andes Fruit (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0055",
+  "tipo": "Factura de venta",
+  "numero": "F001-00040",
+  "fecha": "2026-02-03",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Exportadora Andes Fruit (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0056",
+  "tipo": "Factura de venta",
+  "numero": "F001-00041",
+  "fecha": "2026-02-03",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0057",
+  "tipo": "Factura de compra",
+  "numero": "F005-4078",
+  "fecha": "2026-02-04",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Fundo Las Lomas E.I.R.L.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0058",
+  "tipo": "Factura de venta",
+  "numero": "F001-00042",
+  "fecha": "2026-02-05",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0059",
+  "tipo": "Factura de venta",
+  "numero": "F001-00043",
+  "fecha": "2026-02-05",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0060",
+  "tipo": "Factura de venta",
+  "numero": "F001-00044",
+  "fecha": "2026-02-05",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0061",
+  "tipo": "Contrato",
+  "numero": "CON-02848",
+  "fecha": "2026-02-05",
+  "area": "Administración",
+  "responsable": "T03",
+  "descripcion": "Alquiler de planta febrero",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0062",
+  "tipo": "Factura de compra",
+  "numero": "F001-9739",
+  "fecha": "2026-02-07",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Distribuidora Azucarera Norte S.A.C.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0063",
+  "tipo": "Factura de compra",
+  "numero": "F004-6025",
+  "fecha": "2026-02-07",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Cartones Piura E.I.R.L.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0064",
+  "tipo": "Factura de venta",
+  "numero": "F001-00045",
+  "fecha": "2026-02-07",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Exportadora Andes Fruit (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0065",
+  "tipo": "Factura de venta",
+  "numero": "F001-00046",
+  "fecha": "2026-02-07",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0066",
+  "tipo": "Factura de venta",
+  "numero": "F001-00047",
+  "fecha": "2026-02-07",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0067",
+  "tipo": "Factura de compra",
+  "numero": "F002-3324",
+  "fecha": "2026-02-10",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Envases del Pacífico S.A.C.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0068",
+  "tipo": "Factura de venta",
+  "numero": "F001-00048",
+  "fecha": "2026-02-10",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0069",
+  "tipo": "Factura de venta",
+  "numero": "F001-00049",
+  "fecha": "2026-02-10",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0070",
+  "tipo": "Factura de venta",
+  "numero": "F001-00050",
+  "fecha": "2026-02-10",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0071",
+  "tipo": "Factura de compra",
+  "numero": "F004-3657",
+  "fecha": "2026-02-11",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Distribuidora Azucarera Norte S.A.C.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0072",
+  "tipo": "Factura de compra",
+  "numero": "F005-5838",
+  "fecha": "2026-02-11",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Fundo Las Lomas E.I.R.L.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0073",
+  "tipo": "Factura de compra",
+  "numero": "F001-8864",
+  "fecha": "2026-02-12",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Envases del Pacífico S.A.C.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0074",
+  "tipo": "Factura de venta",
+  "numero": "F001-00051",
+  "fecha": "2026-02-12",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0075",
+  "tipo": "Factura de venta",
+  "numero": "F001-00052",
+  "fecha": "2026-02-12",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0076",
+  "tipo": "Factura de venta",
+  "numero": "F001-00053",
+  "fecha": "2026-02-12",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0077",
+  "tipo": "Recibo",
+  "numero": "REC-02652",
+  "fecha": "2026-02-12",
+  "area": "Administración",
+  "responsable": "T03",
+  "descripcion": "Internet, telefonía y agua",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0078",
+  "tipo": "Factura de venta",
+  "numero": "F001-00054",
+  "fecha": "2026-02-14",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0079",
+  "tipo": "Factura de venta",
+  "numero": "F001-00055",
+  "fecha": "2026-02-14",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0080",
+  "tipo": "Factura de venta",
+  "numero": "F001-00056",
+  "fecha": "2026-02-14",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0081",
+  "tipo": "Factura de venta",
+  "numero": "F001-00057",
+  "fecha": "2026-02-17",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0082",
+  "tipo": "Factura de venta",
+  "numero": "F001-00058",
+  "fecha": "2026-02-17",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0083",
+  "tipo": "Factura de venta",
+  "numero": "F001-00059",
+  "fecha": "2026-02-17",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0084",
+  "tipo": "Factura de compra",
+  "numero": "F007-5301",
+  "fecha": "2026-02-18",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Fundo Las Lomas E.I.R.L.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0085",
+  "tipo": "Recibo",
+  "numero": "REC-02610",
+  "fecha": "2026-02-18",
+  "area": "Administración",
+  "responsable": "T03",
+  "descripcion": "Energía eléctrica febrero",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0086",
+  "tipo": "Factura de venta",
+  "numero": "F001-00060",
+  "fecha": "2026-02-19",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Exportadora Andes Fruit (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0087",
+  "tipo": "Factura de venta",
+  "numero": "F001-00061",
+  "fecha": "2026-02-19",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0088",
+  "tipo": "Factura de venta",
+  "numero": "F001-00062",
+  "fecha": "2026-02-19",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0089",
+  "tipo": "Factura",
+  "numero": "FAC-02331",
+  "fecha": "2026-02-20",
+  "area": "Administración",
+  "responsable": "T03",
+  "descripcion": "Mantenimiento de equipos de planta",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0090",
+  "tipo": "Factura de venta",
+  "numero": "F001-00063",
+  "fecha": "2026-02-21",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Exportadora Andes Fruit (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0091",
+  "tipo": "Factura de venta",
+  "numero": "F001-00064",
+  "fecha": "2026-02-21",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0092",
+  "tipo": "Factura de venta",
+  "numero": "F001-00065",
+  "fecha": "2026-02-21",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Exportadora Andes Fruit (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0093",
+  "tipo": "Factura de compra",
+  "numero": "F003-4219",
+  "fecha": "2026-02-23",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Envases del Pacífico S.A.C.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0094",
+  "tipo": "Factura de compra",
+  "numero": "F008-4607",
+  "fecha": "2026-02-24",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Envases del Pacífico S.A.C.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0095",
+  "tipo": "Factura de venta",
+  "numero": "F001-00066",
+  "fecha": "2026-02-24",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0096",
+  "tipo": "Factura de venta",
+  "numero": "F001-00067",
+  "fecha": "2026-02-24",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0097",
+  "tipo": "Factura de venta",
+  "numero": "F001-00068",
+  "fecha": "2026-02-24",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0098",
+  "tipo": "Factura de compra",
+  "numero": "F007-4487",
+  "fecha": "2026-02-25",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Agrícola Valle del Chira S.A.C.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0099",
+  "tipo": "Factura de venta",
+  "numero": "F001-00069",
+  "fecha": "2026-02-26",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Exportadora Andes Fruit (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0100",
+  "tipo": "Factura de venta",
+  "numero": "F001-00070",
+  "fecha": "2026-02-26",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0101",
+  "tipo": "Factura de venta",
+  "numero": "F001-00071",
+  "fecha": "2026-02-26",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0102",
+  "tipo": "Factura de venta",
+  "numero": "F001-00072",
+  "fecha": "2026-02-28",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Exportadora Andes Fruit (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0103",
+  "tipo": "Factura de venta",
+  "numero": "F001-00073",
+  "fecha": "2026-02-28",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Exportadora Andes Fruit (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0104",
+  "tipo": "Factura de venta",
+  "numero": "F001-00074",
+  "fecha": "2026-02-28",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0105",
+  "tipo": "Factura de venta",
+  "numero": "F001-00075",
+  "fecha": "2026-03-03",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Exportadora Andes Fruit (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0106",
+  "tipo": "Factura de venta",
+  "numero": "F001-00076",
+  "fecha": "2026-03-03",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0107",
+  "tipo": "Factura de venta",
+  "numero": "F001-00077",
+  "fecha": "2026-03-03",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Exportadora Andes Fruit (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0108",
+  "tipo": "Factura de compra",
+  "numero": "F006-6414",
+  "fecha": "2026-03-04",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Agrícola Valle del Chira S.A.C.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0109",
+  "tipo": "Factura de venta",
+  "numero": "F001-00078",
+  "fecha": "2026-03-05",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Exportadora Andes Fruit (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0110",
+  "tipo": "Factura de venta",
+  "numero": "F001-00079",
+  "fecha": "2026-03-05",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Exportadora Andes Fruit (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0111",
+  "tipo": "Factura de venta",
+  "numero": "F001-00080",
+  "fecha": "2026-03-05",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0112",
+  "tipo": "Contrato",
+  "numero": "CON-03875",
+  "fecha": "2026-03-05",
+  "area": "Administración",
+  "responsable": "T03",
+  "descripcion": "Alquiler de planta marzo",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0113",
+  "tipo": "Factura de venta",
+  "numero": "F001-00081",
+  "fecha": "2026-03-07",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0114",
+  "tipo": "Factura de venta",
+  "numero": "F001-00082",
+  "fecha": "2026-03-07",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Exportadora Andes Fruit (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0115",
+  "tipo": "Factura de venta",
+  "numero": "F001-00083",
+  "fecha": "2026-03-07",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0116",
+  "tipo": "Factura de compra",
+  "numero": "F002-4074",
+  "fecha": "2026-03-08",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Cartones Piura E.I.R.L.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0117",
+  "tipo": "Factura de compra",
+  "numero": "F009-1186",
+  "fecha": "2026-03-09",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Distribuidora Azucarera Norte S.A.C.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0118",
+  "tipo": "Factura de compra",
+  "numero": "F002-3553",
+  "fecha": "2026-03-09",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Distribuidora Azucarera Norte S.A.C.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0119",
+  "tipo": "Factura de venta",
+  "numero": "F001-00084",
+  "fecha": "2026-03-10",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0120",
+  "tipo": "Factura de venta",
+  "numero": "F001-00085",
+  "fecha": "2026-03-10",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0121",
+  "tipo": "Factura de venta",
+  "numero": "F001-00086",
+  "fecha": "2026-03-10",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0122",
+  "tipo": "Factura de compra",
+  "numero": "F005-2380",
+  "fecha": "2026-03-11",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Envases del Pacífico S.A.C.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0123",
+  "tipo": "Factura de compra",
+  "numero": "F007-9549",
+  "fecha": "2026-03-11",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Fundo Las Lomas E.I.R.L.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0124",
+  "tipo": "Factura de compra",
+  "numero": "F001-4035",
+  "fecha": "2026-03-12",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Envases del Pacífico S.A.C.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0125",
+  "tipo": "Factura de venta",
+  "numero": "F001-00087",
+  "fecha": "2026-03-12",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0126",
+  "tipo": "Factura de venta",
+  "numero": "F001-00088",
+  "fecha": "2026-03-12",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Exportadora Andes Fruit (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0127",
+  "tipo": "Factura de venta",
+  "numero": "F001-00089",
+  "fecha": "2026-03-12",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0128",
+  "tipo": "Recibo",
+  "numero": "REC-03137",
+  "fecha": "2026-03-12",
+  "area": "Administración",
+  "responsable": "T03",
+  "descripcion": "Internet, telefonía y agua",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0129",
+  "tipo": "Factura de venta",
+  "numero": "F001-00090",
+  "fecha": "2026-03-14",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Exportadora Andes Fruit (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0130",
+  "tipo": "Factura de venta",
+  "numero": "F001-00091",
+  "fecha": "2026-03-14",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0131",
+  "tipo": "Factura de venta",
+  "numero": "F001-00092",
+  "fecha": "2026-03-14",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Exportadora Andes Fruit (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0132",
+  "tipo": "Factura de venta",
+  "numero": "F001-00093",
+  "fecha": "2026-03-17",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0133",
+  "tipo": "Factura de venta",
+  "numero": "F001-00094",
+  "fecha": "2026-03-17",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0134",
+  "tipo": "Factura de venta",
+  "numero": "F001-00095",
+  "fecha": "2026-03-17",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0135",
+  "tipo": "Factura de compra",
+  "numero": "F009-5892",
+  "fecha": "2026-03-18",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Agrícola Valle del Chira S.A.C.",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0136",
+  "tipo": "Recibo",
+  "numero": "REC-03634",
+  "fecha": "2026-03-18",
+  "area": "Administración",
+  "responsable": "T03",
+  "descripcion": "Energía eléctrica marzo",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0137",
+  "tipo": "Factura de venta",
+  "numero": "F001-00096",
+  "fecha": "2026-03-19",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0138",
+  "tipo": "Factura de venta",
+  "numero": "F001-00097",
+  "fecha": "2026-03-19",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0139",
+  "tipo": "Factura de venta",
+  "numero": "F001-00098",
+  "fecha": "2026-03-19",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0140",
+  "tipo": "Factura",
+  "numero": "FAC-03319",
+  "fecha": "2026-03-20",
+  "area": "Administración",
+  "responsable": "T03",
+  "descripcion": "Mantenimiento de equipos de planta",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0141",
+  "tipo": "Factura de venta",
+  "numero": "F001-00099",
+  "fecha": "2026-03-21",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0142",
+  "tipo": "Factura de venta",
+  "numero": "F001-00100",
+  "fecha": "2026-03-21",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0143",
+  "tipo": "Factura de venta",
+  "numero": "F001-00101",
+  "fecha": "2026-03-21",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0144",
+  "tipo": "Factura de compra",
+  "numero": "F005-9004",
+  "fecha": "2026-03-24",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Envases del Pacífico S.A.C.",
+  "estado": "En revisión"
+ },
+ {
+  "id": "DOC-0145",
+  "tipo": "Factura de venta",
+  "numero": "F001-00102",
+  "fecha": "2026-03-24",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Registrado"
+ },
+ {
+  "id": "DOC-0146",
+  "tipo": "Factura de venta",
+  "numero": "F001-00103",
+  "fecha": "2026-03-24",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Exportadora Andes Fruit (ficticio)",
+  "estado": "Registrado"
+ },
+ {
+  "id": "DOC-0147",
+  "tipo": "Factura de venta",
+  "numero": "F001-00104",
+  "fecha": "2026-03-24",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Registrado"
+ },
+ {
+  "id": "DOC-0148",
+  "tipo": "Factura de compra",
+  "numero": "F004-3490",
+  "fecha": "2026-03-25",
+  "area": "Compras",
+  "responsable": "T05",
+  "descripcion": "Factura de Fundo Las Lomas E.I.R.L.",
+  "estado": "En revisión"
+ },
+ {
+  "id": "DOC-0149",
+  "tipo": "Factura de venta",
+  "numero": "F001-00105",
+  "fecha": "2026-03-26",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Registrado"
+ },
+ {
+  "id": "DOC-0150",
+  "tipo": "Factura de venta",
+  "numero": "F001-00106",
+  "fecha": "2026-03-26",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Minimarket San Miguel (ficticio)",
+  "estado": "Registrado"
+ },
+ {
+  "id": "DOC-0151",
+  "tipo": "Factura de venta",
+  "numero": "F001-00107",
+  "fecha": "2026-03-26",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Registrado"
+ },
+ {
+  "id": "DOC-0152",
+  "tipo": "Factura de venta",
+  "numero": "F001-00108",
+  "fecha": "2026-03-28",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Registrado"
+ },
+ {
+  "id": "DOC-0153",
+  "tipo": "Factura de venta",
+  "numero": "F001-00109",
+  "fecha": "2026-03-28",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Distribuidora La Costeña (ficticio)",
+  "estado": "Registrado"
+ },
+ {
+  "id": "DOC-0154",
+  "tipo": "Factura de venta",
+  "numero": "F001-00110",
+  "fecha": "2026-03-31",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Bodegas Unidas Piura (ficticio)",
+  "estado": "Registrado"
+ },
+ {
+  "id": "DOC-0155",
+  "tipo": "Factura de venta",
+  "numero": "F001-00111",
+  "fecha": "2026-03-31",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Venta a Supermercados del Norte (ficticio)",
+  "estado": "Registrado"
+ },
+ {
+  "id": "DOC-0156",
+  "tipo": "Informe de calidad",
+  "numero": "IC-01",
+  "fecha": "2026-01-02",
+  "area": "Calidad",
+  "responsable": "T09",
+  "descripcion": "Informe semanal de control de calidad y trazabilidad de lotes",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0157",
+  "tipo": "Informe de calidad",
+  "numero": "IC-02",
+  "fecha": "2026-01-09",
+  "area": "Calidad",
+  "responsable": "T09",
+  "descripcion": "Informe semanal de control de calidad y trazabilidad de lotes",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0158",
+  "tipo": "Informe de calidad",
+  "numero": "IC-03",
+  "fecha": "2026-01-16",
+  "area": "Calidad",
+  "responsable": "T09",
+  "descripcion": "Informe semanal de control de calidad y trazabilidad de lotes",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0159",
+  "tipo": "Informe de calidad",
+  "numero": "IC-04",
+  "fecha": "2026-01-23",
+  "area": "Calidad",
+  "responsable": "T09",
+  "descripcion": "Informe semanal de control de calidad y trazabilidad de lotes",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0160",
+  "tipo": "Informe de calidad",
+  "numero": "IC-05",
+  "fecha": "2026-01-30",
+  "area": "Calidad",
+  "responsable": "T09",
+  "descripcion": "Informe semanal de control de calidad y trazabilidad de lotes",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0161",
+  "tipo": "Informe de calidad",
+  "numero": "IC-06",
+  "fecha": "2026-02-06",
+  "area": "Calidad",
+  "responsable": "T09",
+  "descripcion": "Informe semanal de control de calidad y trazabilidad de lotes",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0162",
+  "tipo": "Informe de calidad",
+  "numero": "IC-07",
+  "fecha": "2026-02-13",
+  "area": "Calidad",
+  "responsable": "T09",
+  "descripcion": "Informe semanal de control de calidad y trazabilidad de lotes",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0163",
+  "tipo": "Informe de calidad",
+  "numero": "IC-08",
+  "fecha": "2026-02-20",
+  "area": "Calidad",
+  "responsable": "T09",
+  "descripcion": "Informe semanal de control de calidad y trazabilidad de lotes",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0164",
+  "tipo": "Informe de calidad",
+  "numero": "IC-09",
+  "fecha": "2026-02-27",
+  "area": "Calidad",
+  "responsable": "T09",
+  "descripcion": "Informe semanal de control de calidad y trazabilidad de lotes",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0165",
+  "tipo": "Informe de calidad",
+  "numero": "IC-10",
+  "fecha": "2026-03-06",
+  "area": "Calidad",
+  "responsable": "T09",
+  "descripcion": "Informe semanal de control de calidad y trazabilidad de lotes",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0166",
+  "tipo": "Informe de calidad",
+  "numero": "IC-11",
+  "fecha": "2026-03-13",
+  "area": "Calidad",
+  "responsable": "T09",
+  "descripcion": "Informe semanal de control de calidad y trazabilidad de lotes",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0167",
+  "tipo": "Informe de calidad",
+  "numero": "IC-12",
+  "fecha": "2026-03-20",
+  "area": "Calidad",
+  "responsable": "T09",
+  "descripcion": "Informe semanal de control de calidad y trazabilidad de lotes",
+  "estado": "En revisión"
+ },
+ {
+  "id": "DOC-0168",
+  "tipo": "Informe de calidad",
+  "numero": "IC-13",
+  "fecha": "2026-03-27",
+  "area": "Calidad",
+  "responsable": "T09",
+  "descripcion": "Informe semanal de control de calidad y trazabilidad de lotes",
+  "estado": "En revisión"
+ },
+ {
+  "id": "DOC-0169",
+  "tipo": "Certificado",
+  "numero": "CS-2026-01",
+  "fecha": "2026-01-08",
+  "area": "Calidad",
+  "responsable": "T09",
+  "descripcion": "Renovación de certificado sanitario de planta",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0170",
+  "tipo": "Contrato",
+  "numero": "CT-2026-04",
+  "fecha": "2026-02-03",
+  "area": "Ventas",
+  "responsable": "T10",
+  "descripcion": "Contrato de suministro con cliente mayorista",
+  "estado": "Archivado"
+ },
+ {
+  "id": "DOC-0171",
+  "tipo": "Informe",
+  "numero": "IG-2026-03",
+  "fecha": "2026-03-30",
+  "area": "Gerencia",
+  "responsable": "T01",
+  "descripcion": "Informe de gestión del primer trimestre",
+  "estado": "Registrado"
+ }
+]

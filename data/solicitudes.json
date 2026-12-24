@@ -1,0 +1,382 @@
+[
+ {
+  "id": "SOL-0001",
+  "fecha": "2026-01-05",
+  "area": "Producción",
+  "solicitante": "T08",
+  "producto": "MP01",
+  "cantidad": 2900,
+  "motivo": "Reposición para producción",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0002",
+  "fecha": "2026-01-06",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP02",
+  "cantidad": 650,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0003",
+  "fecha": "2026-01-06",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP03",
+  "cantidad": 5,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0004",
+  "fecha": "2026-01-06",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP04",
+  "cantidad": 1500,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0005",
+  "fecha": "2026-01-06",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP05",
+  "cantidad": 4000,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0006",
+  "fecha": "2026-01-06",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP06",
+  "cantidad": 650,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0007",
+  "fecha": "2026-01-12",
+  "area": "Producción",
+  "solicitante": "T08",
+  "producto": "MP01",
+  "cantidad": 3200,
+  "motivo": "Reposición para producción",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0008",
+  "fecha": "2026-01-19",
+  "area": "Producción",
+  "solicitante": "T08",
+  "producto": "MP01",
+  "cantidad": 2900,
+  "motivo": "Reposición para producción",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0009",
+  "fecha": "2026-01-20",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP04",
+  "cantidad": 1200,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0010",
+  "fecha": "2026-01-20",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP05",
+  "cantidad": 3800,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0011",
+  "fecha": "2026-01-26",
+  "area": "Producción",
+  "solicitante": "T07",
+  "producto": "MP01",
+  "cantidad": 3000,
+  "motivo": "Reposición para producción",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0012",
+  "fecha": "2026-02-02",
+  "area": "Producción",
+  "solicitante": "T08",
+  "producto": "MP01",
+  "cantidad": 3300,
+  "motivo": "Reposición para producción",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0013",
+  "fecha": "2026-02-03",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP02",
+  "cantidad": 650,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0014",
+  "fecha": "2026-02-03",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP03",
+  "cantidad": 5,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0015",
+  "fecha": "2026-02-03",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP04",
+  "cantidad": 1500,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0016",
+  "fecha": "2026-02-03",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP05",
+  "cantidad": 4000,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0017",
+  "fecha": "2026-02-03",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP06",
+  "cantidad": 650,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0018",
+  "fecha": "2026-02-09",
+  "area": "Producción",
+  "solicitante": "T08",
+  "producto": "MP01",
+  "cantidad": 3300,
+  "motivo": "Reposición para producción",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0019",
+  "fecha": "2026-02-16",
+  "area": "Producción",
+  "solicitante": "T07",
+  "producto": "MP01",
+  "cantidad": 3300,
+  "motivo": "Reposición para producción",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0020",
+  "fecha": "2026-02-17",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP04",
+  "cantidad": 1200,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0021",
+  "fecha": "2026-02-17",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP05",
+  "cantidad": 3800,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0022",
+  "fecha": "2026-02-23",
+  "area": "Producción",
+  "solicitante": "T07",
+  "producto": "MP01",
+  "cantidad": 3000,
+  "motivo": "Reposición para producción",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0023",
+  "fecha": "2026-03-02",
+  "area": "Producción",
+  "solicitante": "T08",
+  "producto": "MP01",
+  "cantidad": 2900,
+  "motivo": "Reposición para producción",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0024",
+  "fecha": "2026-03-03",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP02",
+  "cantidad": 650,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0025",
+  "fecha": "2026-03-03",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP03",
+  "cantidad": 5,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0026",
+  "fecha": "2026-03-03",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP04",
+  "cantidad": 1500,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0027",
+  "fecha": "2026-03-03",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP05",
+  "cantidad": 4000,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0028",
+  "fecha": "2026-03-03",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP06",
+  "cantidad": 650,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0029",
+  "fecha": "2026-03-09",
+  "area": "Producción",
+  "solicitante": "T08",
+  "producto": "MP01",
+  "cantidad": 2900,
+  "motivo": "Reposición para producción",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0030",
+  "fecha": "2026-03-16",
+  "area": "Producción",
+  "solicitante": "T07",
+  "producto": "MP01",
+  "cantidad": 2900,
+  "motivo": "Reposición para producción",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0031",
+  "fecha": "2026-03-17",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP04",
+  "cantidad": 1200,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0032",
+  "fecha": "2026-03-17",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP05",
+  "cantidad": 3800,
+  "motivo": "Reposición de stock",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0033",
+  "fecha": "2026-03-23",
+  "area": "Producción",
+  "solicitante": "T08",
+  "producto": "MP01",
+  "cantidad": 3200,
+  "motivo": "Reposición para producción",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0034",
+  "fecha": "2026-03-30",
+  "area": "Producción",
+  "solicitante": "T07",
+  "producto": "MP01",
+  "cantidad": 2900,
+  "motivo": "Reposición para producción",
+  "estado": "Atendida"
+ },
+ {
+  "id": "SOL-0035",
+  "fecha": "2026-03-27",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP02",
+  "cantidad": 800,
+  "motivo": "Pedido de temporada alta",
+  "estado": "Pendiente"
+ },
+ {
+  "id": "SOL-0036",
+  "fecha": "2026-03-30",
+  "area": "Almacén",
+  "solicitante": "T06",
+  "producto": "MP06",
+  "cantidad": 300,
+  "motivo": "Cajas para exportación",
+  "estado": "Pendiente"
+ },
+ {
+  "id": "SOL-0037",
+  "fecha": "2026-02-12",
+  "area": "Almacén",
+  "solicitante": "T05",
+  "producto": "MP03",
+  "cantidad": 40,
+  "motivo": "Duplicada: ya había stock",
+  "estado": "Rechazada"
+ },
+ {
+  "id": "SOL-0038",
+  "fecha": "2026-03-25",
+  "area": "Almacén",
+  "solicitante": "T05",
+  "producto": "MP05",
+  "cantidad": 4000,
+  "motivo": "Reposición de stock",
+  "estado": "Aprobada"
+ }
+]
