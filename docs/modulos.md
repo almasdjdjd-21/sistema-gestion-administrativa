@@ -53,7 +53,7 @@ Las alertas y los pendientes se miden **a la fecha de corte**, el 31/03/2026.
 
 **Para qué sirve:** saber cuánto entra, cuánto sale, en qué se gasta y si hay todo listo para cerrar el mes.
 
-- **Ingresos y gastos**: lista con categoría y comprobante, filtros, total neto, nuevo movimiento con validación (la categoría debe ser del mismo tipo) y CSV.
+- **Ingresos y gastos**: lista con categoría y comprobante, filtros, total neto, nuevo movimiento con validación (la categoría debe ser del mismo tipo), CSV, plantilla e importación desde Excel (ver abajo).
 - **Presupuesto vs real**: por categoría, con la diferencia, el porcentaje de ejecución y un gráfico.
 - **Resumen mensual**: ingresos, gastos, resultado y margen de cada mes. Incluye un estado de resultados simplificado por categoría.
 - **Preparación de cierre**: 6 controles con «Cumple / No cumple» y el detalle de qué falta:
@@ -162,3 +162,16 @@ Fórmulas completas: [indicadores.md](indicadores.md).
 
 - **↓ Guardar copia** descarga un archivo `.json` con todos los datos de este navegador.
 - **↑ Cargar copia** lo restaura. Antes de reemplazar los datos, comprueba que el archivo sea una copia de este sistema; si no lo es, no cambia nada.
+
+## Importar movimientos desde Excel
+
+En Finanzas → Ingresos y gastos:
+
+1. **↓ Plantilla** descarga un CSV con las columnas Fecha, Tipo, Categoría, Descripción, Comprobante y Monto, y dos filas de ejemplo.
+2. Se llena en Excel y se guarda como CSV (con `;` o `,`, en UTF-8 o ANSI).
+3. **↑ Importar CSV** revisa el archivo completo antes de guardar:
+   - acepta fechas `2026-03-28` o `28/03/2026`, montos `850,50`, `1.200,00` o `1,200.00`, y la categoría por nombre (sin importar mayúsculas ni tildes) o por código (`C04`);
+   - aplica las mismas reglas que el formulario: la categoría debe ser del tipo correcto, la fecha debe existir y estar en el periodo, y el monto debe ser mayor que cero;
+   - rechaza filas que ya están registradas o que se repiten dentro del archivo, para no duplicar.
+4. Si una fila tiene un problema, **no se registra ninguna** y se muestra la lista de filas con el motivo, para corregirlas en Excel. Si todo está bien, se muestra cuántos ingresos y gastos se van a registrar y por cuánto, antes de confirmar.
+5. La importación queda en la bitácora, con el rango de códigos creados.

@@ -64,7 +64,7 @@ python scripts/p02_verificar.py  # abre web/verificar.html con Edge y compara la
 Resultado actual de la verificación:
 
 - **61 de 61 indicadores coinciden** entre Python y la web.
-- **26 de 26 pruebas de reglas** del negocio pasan.
+- **30 de 30 pruebas de reglas** del negocio pasan.
 
 ## Lo que este sistema NO es (límites honestos)
 

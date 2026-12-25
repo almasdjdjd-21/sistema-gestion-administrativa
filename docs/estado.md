@@ -27,7 +27,7 @@
 - [x] Copia de seguridad: «Guardar copia» descarga un .json y «Cargar copia» lo restaura (etapa 6, 2026-12-25).
 - [x] Verificación automática:
   - 61 de 61 indicadores iguales entre Python y JavaScript;
-  - 26 de 26 pruebas de reglas correctas.
+  - 30 de 30 pruebas de reglas correctas.
 - [x] Revisado en escritorio (1440 px) y celular (390 px).
 - [x] Documentación: README, módulos, modelo de datos, indicadores, hoja de ruta y este archivo.
 
@@ -42,7 +42,7 @@
 ## Pendiente (ver hoja de ruta)
 
 - [x] Editar o anular registros con motivo (etapa 5).
-- [x] Respaldo en JSON (etapa 6). Falta: importar movimientos desde una plantilla de Excel.
+- [x] Respaldo en JSON e importación de movimientos desde una plantilla de Excel en CSV (etapa 6).
 - [ ] Servidor y base de datos compartida (etapa 7).
 - [ ] Usuarios y roles (etapa 8).
 - [x] Integración al portafolio como proyecto 04 (etapa 9): tarjeta, copia en `proyectos/sistema-gestion/`, Notion y perfil de GitHub.
