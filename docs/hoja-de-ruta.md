@@ -28,15 +28,15 @@ Para un uso real con varios usuarios hace falta un servidor con base de datos (e
 | 2 | Interfaz y módulos con registros | 8 módulos, tablas con búsqueda y filtros, formularios con validación, reglas del negocio todo-o-nada | 1 | ✅ Hecha |
 | 3 | Indicadores y verificación | Fórmulas en JS iguales a Python, página de pruebas, script que compara | 1, 2 | ✅ Hecha |
 | 4 | Reportes y exportación | CSV para Excel, impresión y PDF, bitácora | 2 | ✅ Hecha (básica) |
-| 5 | Edición y anulación de registros | Corregir un movimiento, anular una OC o un documento con motivo, sin borrar el historial (reversos) | 2 | Alta |
-| 6 | Importar y exportar datos | Respaldo completo en JSON (descargar y cargar), importar movimientos desde una plantilla de Excel (CSV) | 2 | Alta |
+| 5 | Edición y anulación de registros | Corregir un movimiento, anular una OC o un documento con motivo, sin borrar el historial | 2 | ✅ Hecha: editar tareas; anular movimientos, OC emitidas y órdenes de producción con motivo |
+| 6 | Importar y exportar datos | Respaldo completo en JSON (descargar y cargar), importar movimientos desde una plantilla de Excel (CSV) | 2 | ✅ Respaldo JSON hecho · falta importar desde Excel |
 | 7 | Servidor y base de datos compartida | Base de datos real (SQLite/PostgreSQL) y una API pequeña. Opciones gratuitas o de bajo costo: Supabase (PostgreSQL con API), Google Sheets + Apps Script, o un servidor propio en Python (Flask/FastAPI). Cambiar `estado.js` para que lea y escriba en la API | 5, 6 | Media |
 | 8 | Usuarios, roles y auditoría | Inicio de sesión. Roles: Gerencia (ve todo), Administración, Compras, Almacén, Producción (cada uno edita lo suyo). Registro de quién cambió qué y cuándo | 7 | Media |
 | 9 | Integración al portafolio | Copia estática de `web/` en el portafolio como proyecto 04, miniatura, tarjeta «Problema → Qué hice → Resultado», Notion y GitHub. Aprobada por Emir | 3, 4 | ✅ Hecha |
 
 ## Orden recomendado
 
-1. **Etapas 5 y 6**: mejoran la demo sin necesitar un servidor.
+1. **Etapas 5 y 6**: hechas (falta solo importar desde Excel).
 2. **Etapas 7 y 8**: solo si se quiere convertir en una herramienta real de trabajo. Cambian el costo (puede dejar de ser gratis) y la seguridad: datos reales exigen contraseñas y copias de respaldo.
 
 ## Riesgos a cuidar

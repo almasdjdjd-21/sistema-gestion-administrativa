@@ -145,3 +145,20 @@ Fórmulas completas: [indicadores.md](indicadores.md).
 - **Descargar CSV**, que se abre con Excel.
 - **Imprimir o guardar PDF**. Al imprimir se ocultan el menú y los botones.
 - **Bitácora de cambios**: lo que hiciste en este navegador, con fecha y hora.
+
+---
+
+## Corregir, anular y guardar una copia
+
+**Corregir sin borrar.** En un sistema administrativo no se borra un registro, porque se pierde el rastro. Aquí:
+
+- **Tareas abiertas:** botón «Editar» para cambiar el título, el responsable, la prioridad o el vencimiento. Una tarea completada ya no se edita.
+- **Anular con motivo:** el registro queda a la vista, marcado como anulado, y el motivo se guarda en el registro y en la bitácora.
+  - Gasto o ingreso (Finanzas): deja de contar en el resultado, el presupuesto y el cierre. El gasto que viene de recibir una orden de compra no se anula por separado, porque el almacén ya registró la entrada.
+  - Orden de compra emitida (Compras): la solicitud vuelve a «Aprobada» para emitir otra orden.
+  - Orden de producción sin terminar (Operaciones): deja de contar como retrasada y no descuenta insumos.
+
+**Copia de seguridad** (menú lateral):
+
+- **↓ Guardar copia** descarga un archivo `.json` con todos los datos de este navegador.
+- **↑ Cargar copia** lo restaura. Antes de reemplazar los datos, comprueba que el archivo sea una copia de este sistema; si no lo es, no cambia nada.

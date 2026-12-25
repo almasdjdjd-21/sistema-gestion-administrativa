@@ -49,6 +49,8 @@ Notas:
 
 - Funciona sin internet. Sin conexión solo cambia la letra, porque no se descarga la fuente IBM Plex Mono.
 - Los cambios que hagas (tareas, compras, producción…) se guardan **solo en ese navegador** (localStorage). Para volver a los datos originales, pulsa **«Restablecer datos de ejemplo»** en el menú.
+- Para no perder tus cambios o pasarlos a otra computadora, usa **«↓ Guardar copia»**: descarga un archivo `.json`. Con **«↑ Cargar copia»** lo vuelves a cargar.
+- Los registros no se borran: una tarea abierta se puede **editar**, y un gasto o ingreso, una orden de compra emitida o una orden de producción sin terminar se pueden **anular con un motivo**. Lo anulado deja de contar en los indicadores, pero sigue a la vista y queda en la bitácora.
 
 ### Volver a generar los datos y comprobar los cálculos
 
@@ -62,7 +64,7 @@ python scripts/p02_verificar.py  # abre web/verificar.html con Edge y compara la
 Resultado actual de la verificación:
 
 - **61 de 61 indicadores coinciden** entre Python y la web.
-- **17 de 17 pruebas de reglas** del negocio pasan.
+- **26 de 26 pruebas de reglas** del negocio pasan.
 
 ## Lo que este sistema NO es (límites honestos)
 

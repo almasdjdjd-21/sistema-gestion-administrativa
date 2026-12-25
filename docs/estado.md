@@ -23,9 +23,11 @@
 - [x] Controles de preparación de cierre (6 controles).
 - [x] Reportes en CSV (Excel) e impresión o PDF; bitácora de cambios.
 - [x] Guardado en el navegador (localStorage) con botón «Restablecer datos de ejemplo».
+- [x] Editar tareas abiertas y anular con motivo: movimientos financieros, órdenes de compra emitidas y órdenes de producción sin terminar (etapa 5, 2026-12-25).
+- [x] Copia de seguridad: «Guardar copia» descarga un .json y «Cargar copia» lo restaura (etapa 6, 2026-12-25).
 - [x] Verificación automática:
   - 61 de 61 indicadores iguales entre Python y JavaScript;
-  - 17 de 17 pruebas de reglas correctas.
+  - 26 de 26 pruebas de reglas correctas.
 - [x] Revisado en escritorio (1440 px) y celular (390 px).
 - [x] Documentación: README, módulos, modelo de datos, indicadores, hoja de ruta y este archivo.
 
@@ -39,8 +41,8 @@
 
 ## Pendiente (ver hoja de ruta)
 
-- [ ] Editar o anular registros con motivo (etapa 5).
-- [ ] Respaldo en JSON e importación desde Excel (etapa 6).
+- [x] Editar o anular registros con motivo (etapa 5).
+- [x] Respaldo en JSON (etapa 6). Falta: importar movimientos desde una plantilla de Excel.
 - [ ] Servidor y base de datos compartida (etapa 7).
 - [ ] Usuarios y roles (etapa 8).
 - [x] Integración al portafolio como proyecto 04 (etapa 9): tarjeta, copia en `proyectos/sistema-gestion/`, Notion y perfil de GitHub.
